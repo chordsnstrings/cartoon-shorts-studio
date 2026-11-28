@@ -1,0 +1,10 @@
+{"length_s": 30.2, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cheeky tech-sitcom flavour", "pizzicato strings, bouncy bass, glockenspiel, mandolin, brass stabs, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 3.9, "style": "bright surprised fanfare with a mandolin tremolo and a cheeky brass 'ta-da', ends on a stab"},
+  {"name": "order", "s": 3.9, "e": 12.5, "style": "bouncy Italian-pizzeria pizzicato and mandolin, curious glockenspiel counting up, light and quick, ends on a happy ding"},
+  {"name": "pay", "s": 12.5, "e": 16.7, "style": "sneaky tiptoe pizzicato and muted brass, secretive spy feel, quiet"},
+  {"name": "limit", "s": 16.7, "e": 22.1, "style": "deadpan dry comic pause: sparse bassoon and pizzicato plucks, a little stern tuba, then a tick-tock watching feel"},
+  {"name": "beginning", "s": 22.1, "e": 25.0, "style": "playful rising build with glockenspiel and swelling strings, a hint of mischief"},
+  {"name": "ending", "s": 25.0, "e": 30.2, "style": "warm playful outro, bouncy mandolin and pizzicato melody, cheeky button ending"}
+ ]}

@@ -276,3 +276,15 @@ Repo-specific helpers for those steps:
 - Flames ON a body part must be small and rise from it, never cover it: a covered dark foot inside a flame cone read as a bomb / burnt hole.
 - Overlay icons (signal waves, ?) never in front of flames: they vanish; put them on wall or sky.
 - A yard + stairwell short renders ~10-12 min per 168-frame chunk at 2K (6 chunks, jobs=1).
+
+## Gotchas (from the pizza short)
+- Reuse: `studio/src/videos/pizza` has the AI-helper robot with `phone` / `box` (pizza box held out) / `cover` (hands over its eyes) poses
+  (agent.ts), a 3D picnic table + a wobbling stack of pizza boxes (world.ts), thought bubbles with icon sets (pfx.ts `fxThink`: party/diets,
+  flavours, 3x3 boxes, dreams: pizza-house-car-cart), bank / shop / padlock / spending-gauge icons, and cast.ts `beside()` for fx placed along
+  the camera's right of a card (icons stay in frame).
+- Medium shots at ~2.3 m from a 1.5 m robot crop the head + every fx above it: pull back to 3-3.7 m (fov 44-50) and aim at the midpoint of
+  the pair; keep fx within +-0.35 m laterally of the robot at that distance.
+- Verifier reads: flat striped rectangles in a bubble = bricks/banknotes (draw slanted box lids with a slice badge); plain cream box stacks =
+  planks (red band + badge); a red oval with two dots = pig snout; a horizontal magnifier handle across the frame = a rifle (hold it upright at
+  the face); a starburst on top of a tube = a glove.
+- Hook text at 4.9vh wraps "An AI bought 9 pizzas..." to 3 lines: 4.4vh keeps ~24 characters per line.

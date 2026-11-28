@@ -17,6 +17,7 @@ import { GlitchShort, GLITCH_FRAMES } from "./videos/glitch/Short";
 import { MirrorShort, MIRROR_FRAMES } from "./videos/mirror/Short";
 import { RealityShort, REALITY_FRAMES } from "./videos/reality/Short";
 import { MercuryShort, MERCURY_FRAMES } from "./videos/mercury/Short";
+import { PizzaShort, PIZZA_FRAMES } from "./videos/pizza/Short";
 import { DeliveryShort, DELIVERY_FRAMES } from "./videos/delivery/Short";
 import { FiredogShort, FIREDOG_FRAMES } from "./videos/firedog/Short";
 import { MillionShort, MILLION_FRAMES } from "./videos/million/Short";
@@ -44,5 +45,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="MillionShort" component={MillionShort} durationInFrames={MILLION_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="MarketShort" component={MarketShort} durationInFrames={MARKET_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FinnishShort" component={FinnishShort} durationInFrames={FINNISH_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="PizzaShort" component={PizzaShort} durationInFrames={PIZZA_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
