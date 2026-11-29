@@ -1,0 +1,12 @@
+{"length_s": 34.67, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cheeky gadget-sitcom flavour", "pizzicato strings, bouncy bass, glockenspiel, marimba, muted brass stabs, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 3.95, "style": "sudden comic shock: a glassy glockenspiel shimmer cut by a brass 'uh-oh' stab and a tense tremolo"},
+  {"name": "live", "s": 3.95, "e": 7.0, "style": "bright bouncy streamer pop groove with marimba and claps, cheerful, ends on a sharp record-scratch style stop"},
+  {"name": "deadpan", "s": 7.0, "e": 10.0, "style": "deadpan dry comic pause: sparse pizzicato plucks and a stern tuba, tiptoe"},
+  {"name": "spread", "s": 10.0, "e": 14.05, "style": "creepy-funny suspense: low pizzicato ostinato and a rising string tremolo that swells slowly"},
+  {"name": "store", "s": 14.05, "e": 18.95, "style": "shiny showroom jingle: glockenspiel and soft synth pads, polished and proud, light"},
+  {"name": "owners", "s": 18.95, "e": 24.8, "style": "comic escalating pizzicato with brass stabs, building faster and sillier"},
+  {"name": "fix", "s": 24.8, "e": 29.45, "style": "busy workshop tinkering: woodblock and marimba ticks, a deflating trombone sigh at the end"},
+  {"name": "ending", "s": 29.45, "e": 34.67, "style": "warm playful outro, bouncy marimba and pizzicato melody, cheeky button ending"}
+ ]}

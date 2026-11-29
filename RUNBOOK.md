@@ -288,3 +288,14 @@ Repo-specific helpers for those steps:
   planks (red band + badge); a red oval with two dots = pig snout; a horizontal magnifier handle across the frame = a rifle (hold it upright at
   the face); a starburst on top of a tube = a glove.
 - Hook text at 4.9vh wraps "An AI bought 9 pizzas..." to 3 lines: 4.4vh keeps ~24 characters per line.
+
+## Gotchas (from the duo short)
+- Reuse: `studio/src/videos/duo` has `buildRoom` (streamer room: standing desk + modesty panel, foam squares, LED strips, ring light, stream
+  camera + tally, chat monitor), a repair bench (`buildOffice`), `fxFold` (a foldable that opens like a book in two hands; failing screen =
+  bright fold line + soft inky stain), chat hearts/gasp faces rising from a monitor (`chatFloat`), drop/bend/calendar/panel/hinge/battery icons.
+- Standing cards are 2.1 m tall with big heads: a camera 1-2 m away fills the frame with a face. Medium shots 2.3-3 m, wides 3.5 m+; set the
+  `aim()` distance to the subject distance so pushK creeps toward her, not through her.
+- A hand-held prop directly under the face (phone at canvas y ~420) covers the mouth in close-ups and read as a gag: hold it at y 455-515.
+- A jagged black blob with white shards on a screen reads as a bullet/impact hole: show screen failure as a soft stain along a bright line.
+- Corner icons in a portrait medium shot are tiny or cut: show one big icon at a time centred above the head (canvas y ~ -35).
+- Desk with no front panel: in a 3/4 wide the legs show underneath and the character reads as standing in front of it; add a modesty panel.
