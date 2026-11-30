@@ -299,3 +299,14 @@ Repo-specific helpers for those steps:
 - A jagged black blob with white shards on a screen reads as a bullet/impact hole: show screen failure as a soft stain along a bright line.
 - Corner icons in a portrait medium shot are tiny or cut: show one big icon at a time centred above the head (canvas y ~ -35).
 - Desk with no front panel: in a 3/4 wide the legs show underneath and the character reads as standing in front of it; add a modesty panel.
+
+## Gotchas (from the grenade short)
+- Reuse: `studio/src/videos/grenade` has `buildTestYard` (crash-test yard, concrete blast barrier with hazard bands, a service PIT with steel
+  runways under the wheels, test hall), `makeCar()` (teal SUV with glass, a near-side door on a pivot, battery pack + cooling band, swappable
+  skid-shield map clean/sooty/dented, emissive head/tail lights) and gfx.ts (blast star, cream poof, spark streak, shard, cell, drop, lock,
+  power, alert ring).
+- A car on jack stands with hanging wheels read as a bus/jeep on red cones: stand vehicles on their wheels; give them glass + a slanted screen.
+- Looking up from a pit, a car underside reads as a plain metal ceiling (the body hides the wheels). Fill it with big fx and keep those
+  shots short, or use a cutaway/lift next time.
+- Thin-ray fxBurst hits read as spiders; use fxPow (fat jagged star) for impacts.
+- Shallow news days: WebFetch fails on many sites; a general-purpose research agent with the full criteria found the story in ~8 min.
