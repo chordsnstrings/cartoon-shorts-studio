@@ -310,3 +310,15 @@ Repo-specific helpers for those steps:
   shots short, or use a cutaway/lift next time.
 - Thin-ray fxBurst hits read as spiders; use fxPow (fat jagged star) for impacts.
 - Shallow news days: WebFetch fails on many sites; a general-purpose research agent with the full criteria found the story in ~8 min.
+
+## Gotchas (from the garage short)
+- Reuse: `studio/src/videos/garage` has `buildGarage` (underground car park with bays, pillars, strip lights, per-bay green/red lights,
+  ceiling dome cameras, a kiosk), `addCarToBatch` (dozens of parked cars merged into the static batch), `makeCar(col)`, `buildStreet`
+  (skyscraper + mall podium + car park ramp), and the robot in agent.ts with `vest`, `handL/handR` "palm"/"point", `peek`, `facepalm`.
+- Billboards always face the lens, so "A gestures at B" only reads when A and B are >= ~10 deg apart on screen. Check the bearing of
+  every pair from the camera (robot vs. the car it points at): three camera tries ended with the car hidden behind the robot.
+- The far arm (handL) extends screen-left, the near arm (handR) screen-right: pick the arm on the side of whatever it stops/points at.
+- Indoor portrait shots crop a character 3-4 m off the view axis; place cameras so the subject sits within ~12 deg of the look line.
+- Hands below a desk top vanish: for a typing card behind a 1.07 m desk use reach y ~450 (not 490).
+- A held prop raised to y ~420 sits on the mouth (read as walkie-talkie / gag): keep it at chest (y ~490).
+- Chunked 2K render of an interior + one exterior shot: ~10 min per 248-frame chunk (jobs=1).

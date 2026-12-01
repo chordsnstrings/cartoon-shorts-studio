@@ -1,0 +1,51 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.2
+
+-   0.000  f   0  bed garage
+-   0.000  f   0  engine
+-   0.000  f   0  palm servo
+-   0.550  f  16  TYRE SQUEAL
+-   0.600  f  18  ! pop
+-   0.750  f  22  steps
+-   3.610  f 108  wave servo
+-   3.660  f 110  drive off
+-   4.333  f 130  bed street
+-   4.500  f 135  car whoosh
+-   6.133  f 184  bed garage
+-   6.150  f 184  engine pass
+-   6.430  f 193  wave servo
+-   7.880  f 236  point bloop
+-   8.570  f 257  free chime
+-   9.533  f 286  bed garage
+-  10.000  f 300  steps
+-  11.140  f 334  palm servo
+-  11.250  f 338  squeal
+-  11.770  f 353  freeze zip
+-  12.270  f 368  unfreeze
+-  12.867  f 386  bed garage
+-  14.420  f 433  cover servo
+-  14.660  f 440  clack
+-  15.170  f 455  peek
+-  15.450  f 464  ? warble
+-  15.933  f 478  bed garage
+-  15.950  f 478  car crawl
+-  16.120  f 484  scan on
+-  17.040  f 511  target pings
+-  19.080  f 572  data chirps
+-  19.730  f 592  robot chime
+-  20.270  f 608  ! pop
+-  20.867  f 626  bed garage
+-  21.310  f 639  ? pop
+-  23.210  f 696  key taps
+-  24.300  f 729  bed garage
+-  26.710  f 801  remote up
+-  26.860  f 806  sweat drop
+-  27.400  f 822  button glint
+-  27.933  f 838  bed garage
+-  28.980  f 869  signal servos
+-  30.100  f 903  friend car
+-  30.280  f 908  send ding
+-  30.600  f 918  squeal
+-  31.600  f 948  BUMP
+-  31.800  f 954  facepalm clack

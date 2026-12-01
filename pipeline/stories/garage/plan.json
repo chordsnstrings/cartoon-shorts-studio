@@ -1,0 +1,11 @@
+{"length_s": 33.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cheeky robot sitcom flavour", "pizzicato strings, bouncy bass, glockenspiel, marimba, muted trumpet, light drums, playful synth blips", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.4, "style": "bright excited comic opening: a brass stab and a cymbal hit, then bouncy marching pizzicato with a whistle-like piccolo"},
+  {"name": "garage", "s": 4.4, "e": 9.6, "style": "jaunty busy traffic groove: walking bass, marimba, woodblock ticks, cheerful and organised"},
+  {"name": "stop", "s": 9.6, "e": 12.9, "style": "a sudden comic halt: a quick drum fill, then a held brass chord freeze and tiny timpani tap"},
+  {"name": "twist", "s": 12.9, "e": 15.9, "style": "sneaky tiptoe suspense: sparse pizzicato and a curious bassoon"},
+  {"name": "cameras", "s": 15.9, "e": 20.9, "style": "clever gadget groove: synth arpeggios, ticking woodblock, glockenspiel blips, quick and curious"},
+  {"name": "deadpan", "s": 20.9, "e": 27.9, "style": "deadpan comic plod: tuba and bassoon, dry snare, a sly muted trumpet"},
+  {"name": "ending", "s": 27.9, "e": 33.0, "style": "warm playful outro, bouncy marimba and pizzicato melody, cheeky button ending"}
+ ]}
