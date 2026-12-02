@@ -1,0 +1,41 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.1
+
+-   0.000  f   0  GLITCH bed
+-   0.000  f   0  bed room
+-   0.000  f   0  zap
+-   0.050  f   2  cackle chirps
+-   4.510  f 135  nervous warble
+-   5.467  f 164  bed room
+-   6.520  f 196  sparkle chime
+-   8.760  f 263  call ring
+-   9.850  f 296  calendar pop
+-  10.050  f 302  page flips
+-  11.333  f 340  bed room
+-  11.560  f 347  shrug squeak
+-  12.340  f 370  bubble pop
+-  12.500  f 375  gift ding
+-  13.667  f 410  bed room
+-  14.520  f 436  A blips
+-  16.170  f 485  first zap
+-  17.020  f 511  GLITCH ramp
+-  17.267  f 518  bed room
+-  17.350  f 520  speed-up sweep
+-  18.140  f 544  WARP static
+-  19.500  f 585  SHRIEK chaos
+-  19.500  f 585  bed room
+-  19.780  f 593  cackle chirps
+-  21.333  f 640  bed room
+-  21.350  f 640  calm click
+-  22.800  f 684  ? pop
+-  24.300  f 729  dots tumble
+-  24.860  f 746  deadpan warble
+-  24.900  f 747  bed room
+-  26.000  f 780  bed room
+-  27.060  f 812  list pop
+-  27.750  f 832  cross stamp
+-  29.320  f 880  BIG stamp
+-  30.267  f 908  bed room
+-  31.900  f 957  send whoosh
+-  32.050  f 961  send ding

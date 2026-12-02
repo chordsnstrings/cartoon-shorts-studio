@@ -322,3 +322,11 @@ Repo-specific helpers for those steps:
 - Hands below a desk top vanish: for a typing card behind a 1.07 m desk use reach y ~450 (not 490).
 - A held prop raised to y ~420 sits on the mouth (read as walkie-talkie / gag): keep it at chest (y ~490).
 - Chunked 2K render of an interior + one exterior shot: ~10 min per 248-frame chunk (jobs=1).
+
+## Gotchas (from the emma short)
+- Reuse: `studio/src/videos/emma/emmascreen.ts` = a live canvas-texture video-call screen (toon character inside, call UI, count dots, 2D glitch:
+  RGB split, torn slices, pixel blocks) driven by story.ts `screenAt()`; works for any "AI on a screen / video call / livestream" story.
+- A character "inside" a screen: draw it into the screen texture with the toon Pen, never as a card behind the bezel (cards can't be cropped).
+- Two-shot of a person + a 1 m portrait screen: stand them ~0.5 m apart and put the lens ~3.1 m out at fov 50, or both get cut by the edges.
+- scrPt(u, v) icons in a screen close-up: keep |u| <= 0.35 and v <= 0.4 or they fall off the portrait frame.
+- A webcam POV of the user next to the screen keeps a bezel sliver at the edge: hide the screen for that shot and add corner brackets + REC.
