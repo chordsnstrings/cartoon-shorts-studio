@@ -1,0 +1,11 @@
+{"length_s": 30.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cosy coffee-shop jazz flavour with a sneaky spy twist", "pizzicato strings, upright bass, brushed drums, vibraphone, celesta, muted trumpet, finger snaps", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.0, "style": "sudden comic surprise: a whooshing vibraphone swirl and a muted-trumpet 'uh-oh' stab, cheeky and bright"},
+  {"name": "feature", "s": 4.0, "e": 8.0, "style": "sleek shiny gadget-reveal jingle, celesta and soft synth pad sparkle, polished and friendly"},
+  {"name": "listen", "s": 8.0, "e": 13.0, "style": "sneaky tiptoe spy groove, plucked upright bass and finger snaps, quietly curious"},
+  {"name": "reporter", "s": 13.0, "e": 18.7, "style": "cosy café jazz with brushed drums and vibraphone that grows busier and more crowded, comic chatter energy"},
+  {"name": "nolight", "s": 18.7, "e": 22.0, "style": "hushed and secretive, sparse pizzicato and a soft celesta, almost a whisper"},
+  {"name": "advice", "s": 22.0, "e": 25.1, "style": "dry deadpan pause, a single stern tuba note and slow plucks, awkward comic beat"},
+  {"name": "ending", "s": 25.1, "e": 30.0, "style": "warm bouncy outro, playful pizzicato melody and vibraphone, cheeky button ending"}
+ ]}

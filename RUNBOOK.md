@@ -330,3 +330,14 @@ Repo-specific helpers for those steps:
 - Two-shot of a person + a 1 m portrait screen: stand them ~0.5 m apart and put the lens ~3.1 m out at fov 50, or both get cut by the edges.
 - scrPt(u, v) icons in a screen close-up: keep |u| <= 0.35 and v <= 0.4 or they fall off the portrait frame.
 - A webcam POV of the user next to the screen keeps a bezel sliver at the edge: hide the screen for that shot and add corner brackets + REC.
+
+## Gotchas (from the recap short)
+- Reuse: `studio/src/videos/recap` has `buildCafe` (café interior), `makeTable` (round table + chairs posed per shot via story.ts `TABLES`
+  / `tbl()`), speech bubbles with icons that fly into a target (cast.ts `flyBubble`, with dot trails), recap_fx.ts icons (cup, plane, palm,
+  cake, note, dog), a wrist smartwatch card (`fxWatch`), an AI summary card (`fxRecap`) and a drawn forearm-with-watch insert (`fxArmWatch`).
+- Portrait + seated customers IN FRONT of the hero always hide him: stand him mid-room and seat the tables BEHIND him (seated heads sit
+  below his head), placed per shot with placeAt so they stay in frame.
+- Plain three.js meshes added to the world group for a close insert (forearm cylinders) did not show in stills; a drawn card insert was
+  faster and more on-style. Don't sink time debugging a one-shot 3D prop.
+- Jagged sound bolts at a character's chin/neck read as a taser/electric shock: rotate them along mouth -> target and start >= 45 % away.
+- A "z" drawn on an icon counts as a letter to the verifier.

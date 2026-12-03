@@ -25,6 +25,7 @@ import { MillionShort, MILLION_FRAMES } from "./videos/million/Short";
 import { MarketShort, MARKET_FRAMES } from "./videos/market/Short";
 import { GrenadeShort, GRENADE_FRAMES } from "./videos/grenade/Short";
 import { GarageShort, GARAGE_FRAMES } from "./videos/garage/Short";
+import { RecapShort, RECAP_FRAMES } from "./videos/recap/Short";
 import { EmmaShort, EMMA_FRAMES } from "./videos/emma/Short";
 export const RemotionRoot: React.FC = () => (
   <>
@@ -53,6 +54,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="GrenadeShort" component={GrenadeShort} durationInFrames={GRENADE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="EmmaShort" component={EmmaShort} durationInFrames={EMMA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="GarageShort" component={GarageShort} durationInFrames={GARAGE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="RecapShort" component={RecapShort} durationInFrames={RECAP_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DuoShort" component={DuoShort} durationInFrames={DUO_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
