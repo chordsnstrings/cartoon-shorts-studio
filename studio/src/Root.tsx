@@ -22,6 +22,7 @@ import { DuoShort, DUO_FRAMES } from "./videos/duo/Short";
 import { DeliveryShort, DELIVERY_FRAMES } from "./videos/delivery/Short";
 import { FiredogShort, FIREDOG_FRAMES } from "./videos/firedog/Short";
 import { MillionShort, MILLION_FRAMES } from "./videos/million/Short";
+import { ClipperShort, CLIPPER_FRAMES } from "./videos/clipper/Short";
 import { MarketShort, MARKET_FRAMES } from "./videos/market/Short";
 import { GrenadeShort, GRENADE_FRAMES } from "./videos/grenade/Short";
 import { GarageShort, GARAGE_FRAMES } from "./videos/garage/Short";
@@ -47,6 +48,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DeliveryShort" component={DeliveryShort} durationInFrames={DELIVERY_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FiredogShort" component={FiredogShort} durationInFrames={FIREDOG_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="MillionShort" component={MillionShort} durationInFrames={MILLION_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ClipperShort" component={ClipperShort} durationInFrames={CLIPPER_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="MarketShort" component={MarketShort} durationInFrames={MARKET_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FinnishShort" component={FinnishShort} durationInFrames={FINNISH_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="PizzaShort" component={PizzaShort} durationInFrames={PIZZA_FRAMES} fps={30} width={1080} height={1920} />

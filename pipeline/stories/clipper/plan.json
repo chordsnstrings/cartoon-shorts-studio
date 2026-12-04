@@ -1,0 +1,12 @@
+{"length_s": 36.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "space adventure flavour", "pizzicato strings, bouncy synth bass, glockenspiel, brass stabs, timpani, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.95, "style": "big cheeky cartoon space fanfare with a whooshing swoop, sneaky and surprised, like a sly heist"},
+  {"name": "launch", "s": 4.95, "e": 8.1, "style": "adventurous lift-off: rising timpani roll and bright brass, setting off on a long trip"},
+  {"name": "buzz", "s": 8.1, "e": 12.9, "style": "zippy fly-by: fast pizzicato and synth bass, doppler-like swoop, playful wonder"},
+  {"name": "slingshot", "s": 12.9, "e": 19.15, "style": "bouncy slingshot: glockenspiel arpeggios winding up in a circle then springing off, accelerating, triumphant little brass kick"},
+  {"name": "mars", "s": 19.15, "e": 23.0, "style": "daring close shave: tense tremolo strings, then a cheeky brass sting"},
+  {"name": "instruments", "s": 23.0, "e": 27.2, "style": "mischievous and sneaky: tiptoe pizzicato bassoon, quirky bleeps, comic"},
+  {"name": "nextstop", "s": 27.2, "e": 31.7, "style": "wondrous and icy: shimmering celesta and soft strings, sense of a long journey ahead"},
+  {"name": "ending", "s": 31.7, "e": 36.0, "style": "warm playful outro, bouncy pizzicato and glockenspiel melody, cheeky button ending"}
+ ]}

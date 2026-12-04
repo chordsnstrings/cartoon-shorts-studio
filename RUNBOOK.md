@@ -330,3 +330,14 @@ Repo-specific helpers for those steps:
 - Two-shot of a person + a 1 m portrait screen: stand them ~0.5 m apart and put the lens ~3.1 m out at fov 50, or both get cut by the edges.
 - scrPt(u, v) icons in a screen close-up: keep |u| <= 0.35 and v <= 0.4 or they fall off the portrait frame.
 - A webcam POV of the user next to the screen keeps a bezel sliver at the edge: hide the screen for that shot and add corner brackets + REC.
+
+## Gotchas (from the clipper short)
+- Reuse: `studio/src/videos/clipper` re-paints ONE planet sphere per shot (`planetAt` -> earthClip / marsTex / europaTex on the material) and
+  has a Jupiter card (`jupiterTex`), a glowing probe trail tube (hyperbolic slingshot `slPt`), `rush()` streaks, a fuel gauge, check pips.
+- Planet close-ups: hero ~25 m above a R 120 planet with the camera ~7 m back, ~3 m up, looking down ~27 deg (limb at ~2/3 height). At 4 m
+  altitude the 2048 map is blocky mush. Paint fine detail (dashes, small craters) into the map for close range.
+- A planet seen pole-on shows its painted ice cap as a flat white disc: use equator-up rotation in close-ups, tilted in wides.
+- The camera inside the additive atmosphere shell tints the whole sky (Mars read pink): hide the shell in low close-ups.
+- A drawn card in a night shot (eyepiece view) is muted by the night grade even as an unlit fx card: light that shot as "space".
+- Smooth curved crack lines on an icy moon read as baseball seams: jagged, branching polylines.
+- 1080 frames (36 s) of space + hill rendered at 2K in 6 chunks x ~7 min (jobs=1). 91 words at SPEED 1.1 = 35.9 s: budget <= 88 words.
