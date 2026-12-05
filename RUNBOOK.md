@@ -341,3 +341,14 @@ Repo-specific helpers for those steps:
 - A drawn card in a night shot (eyepiece view) is muted by the night grade even as an unlit fx card: light that shot as "space".
 - Smooth curved crack lines on an icy moon read as baseball seams: jagged, branching polylines.
 - 1080 frames (36 s) of space + hill rendered at 2K in 6 chunks x ~7 min (jobs=1). 91 words at SPEED 1.1 = 35.9 s: budget <= 88 words.
+
+## Gotchas (from the flip short)
+- Reuse: `studio/src/videos/flip/neo.ts` = a human-proportioned humanoid with front + profile views (IK legs, crouch, lean, tuck) and
+  `flipAt(u)` for a backflip; cast.ts `neoP(.., roll, lift, mirror)` spins a card about its body centre. Hall/living sets in build.ts.
+- A front-view card rolled in its plane reads as a cartwheel; a backflip needs a PROFILE drawing rolled about the body centre
+  (feet = centre + hc*sin(roll)*cardX - hc*cos(roll)*up).
+- Acrobatics in front of background people: the verifier reads any overlap as hitting them. Put the lens low (~0.75 m, looking up)
+  so the airborne body reads against the wall, and keep the crowd to the sides of the action's screen column.
+- A deep knee-drop landing + floor impact rings read as a crash: land on two feet in a squat, arms forward, sparkles not rings.
+- Front-view phones held at head height read as phone calls; "filming" = phone raised clearly above the head (reach y ~215).
+- Python batch edits: check every replace applied (grep after) - a silently missed replace left icons off-frame for a round.

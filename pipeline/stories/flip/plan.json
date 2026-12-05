@@ -1,0 +1,11 @@
+{"length_s": 33.33, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "bouncy robot sitcom flavour", "pizzicato strings, bouncy bass, glockenspiel, marimba, muted trumpet, light drums, playful synth blips", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 5.0, "style": "triumphant comic opening: a brass fanfare stab and cymbal crash, then a cheeky bouncing groove with handclaps"},
+  {"name": "home", "s": 5.0, "e": 12.0, "style": "gentle cosy domestic tune: soft marimba and pizzicato, warm and careful, a little lullaby-like"},
+  {"name": "jog", "s": 12.0, "e": 15.3, "style": "slow comic plod: tuba and bassoon, lazy and sluggish"},
+  {"name": "buildup", "s": 15.3, "e": 19.3, "style": "suspense drum roll build-up: rising timpani and string tremolo, tension climbing"},
+  {"name": "flip", "s": 19.3, "e": 22.6, "style": "big comic payoff: brass hit, cymbal crash, excited bouncy celebration"},
+  {"name": "boss", "s": 22.6, "e": 28.5, "style": "smug confident strut: walking bass, finger snaps, sly muted trumpet, then a deadpan pause feel"},
+  {"name": "ending", "s": 28.5, "e": 33.33, "style": "warm playful outro, bouncy marimba and pizzicato melody, cheeky button ending"}
+ ]}

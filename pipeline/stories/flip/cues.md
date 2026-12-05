@@ -1,0 +1,47 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.3
+
+-   0.000  f   0  bed hall
+-   0.000  f   0  flip whoosh
+-   0.400  f  12  LAND THUD
+-   0.480  f  14  knee servo
+-   0.600  f  18  cheer + applause
+-   1.600  f  48  arms up servo
+-   1.750  f  52  sparkle
+-   5.000  f 150  bed hall
+-   5.383  f 162  concrete knock
+-   6.250  f 188  cloth flap
+-   6.267  f 188  bed home
+-   7.603  f 228  shield chime
+-   9.400  f 282  feather float
+-  11.013  f 330  knit sparkle
+-  12.000  f 360  bed hall
+-  12.050  f 362  jog steps
+-  14.187  f 426  snail pop
+-  15.267  f 458  bed hall
+-  15.650  f 469  calendar flip
+-  16.787  f 504  crouch servo
+-  17.750  f 532  arm swing
+-  19.117  f 574  take-off
+-  19.217  f 576  FLIP WHOOSH
+-  19.817  f 594  LAND THUD
+-  19.967  f 599  cheer
+-  20.400  f 612  bed hall
+-  21.267  f 638  phone grabs
+-  21.917  f 658  shutters
+-  22.600  f 678  bed hall
+-  23.317  f 700  post swoosh
+-  23.737  f 712  shield chime
+-  25.437  f 763  flex boing
+-  25.467  f 764  like pop
+-  26.200  f 786  bed hall
+-  26.583  f 798  shrug
+-  26.940  f 808  ? pop
+-  27.000  f 810  retry whirl
+-  28.400  f 852  bed home
+-  28.500  f 855  cloth flap
+-  30.167  f 905  send ding
+-  31.500  f 945  tee toss
+-  32.350  f 970  tee lands
+-  32.400  f 972  sparkle
