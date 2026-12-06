@@ -1,0 +1,12 @@
+{"length_s": 35.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cheeky Christmas-market sitcom flavour", "sleigh bells, pizzicato strings, glockenspiel, bouncy tuba bass, brass stabs, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.9, "style": "frantic comic chase with sleigh bells and fast pizzicato, money flying away, ends on a deflating trombone wah-wah"},
+  {"name": "sacks", "s": 4.9, "e": 7.9, "style": "bright cheerful jingle fanfare, glockenspiel sparkle, a triumphant ta-da"},
+  {"name": "busy", "s": 7.9, "e": 12.6, "style": "busy bouncy shop-bustle pizzicato with cash-register brightness, then a cheeky downward slide"},
+  {"name": "santa", "s": 12.6, "e": 16.9, "style": "sweet music-box Christmas lullaby, light and silly, then a sudden comic stop"},
+  {"name": "loud", "s": 16.9, "e": 20.9, "style": "brash overconfident brass march for 2 seconds, then deflated sparse empty-desert feel with a lonely whistle"},
+  {"name": "promise", "s": 20.9, "e": 25.5, "style": "hurried sleigh-ride gallop with sleigh bells, slows to an awkward pause"},
+  {"name": "lazy", "s": 25.5, "e": 30.3, "style": "sleepy lazy tuba waltz with soft celesta, then a small victory fanfare, smug and relaxed"},
+  {"name": "ending", "s": 30.3, "e": 35.0, "style": "warm playful festive outro, sleigh bells and glockenspiel melody, cheeky button ending"}
+ ]}

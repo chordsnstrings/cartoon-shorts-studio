@@ -352,3 +352,14 @@ Repo-specific helpers for those steps:
 - A deep knee-drop landing + floor impact rings read as a crash: land on two feet in a squat, arms forward, sparkles not rings.
 - Front-view phones held at head height read as phone calls; "filming" = phone raised clearly above the head (reach y ~215).
 - Python batch edits: check every replace applied (grep after) - a silently missed replace left icons off-frame for a round.
+
+## Gotchas (from the shops short)
+- Reuse: `studio/src/videos/shops` = market DREAM set alone + three colour-coded robots (agent.ts `tint/apronCol/santa/cap/mega/sit/trophy/sack`)
+  and sfx.ts money/ad/babble/hang-up/tumbleweed/throne/cash-box icons. Hall code is left in build.ts but not built.
+- pushK 0.002 on a 4-5 s hold with the look point 5 m out creeps ~25 % toward a subject 3 m away: heads and side props end up cropped by the end
+  of the shot. Long holds: 0.001; check the LAST frame of every shot in stills, not just the middle.
+- Snow Points volume contains the aisle cameras: hide flakes within ~2.3 m of the lens per frame (world.ts) instead of shrinking the volume.
+- Arms-up robots read as cheering even with shocked faces: for "lost it all" reach after the money with ONE arm, the other low.
+- Flying fx (bills) near the hook text clutter it: keep them below ~y 2.4 at hook framing and behind the characters (negative fwd in beside()).
+- Megaphone/props drawn off a raised hand can leave the 600-wide character canvas and get clipped (read as a flag): point them up.
+- Quiet news weekends: the research agent may find nothing top-tier; a primary results page + several trade outlets was accepted (flagged in SCRIPT.md).
