@@ -1,0 +1,13 @@
+{"length_s": 34.4, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "video-game arena concert flavour", "punchy synth bass, chiptune arpeggios, bright brass stabs, claps, four-on-the-floor kick, playful pizzicato", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.6, "style": "huge stadium arena pop drop, crowd energy, bright synth brass and chiptune arpeggio, big and exciting, ends on a riser"},
+  {"name": "hunt", "s": 4.6, "e": 8.9, "style": "sneaky tiptoe pirate treasure-hunt pizzicato with a cheeky accordion and soft bongos, mischievous"},
+  {"name": "mask", "s": 8.9, "e": 11.6, "style": "suspense drum roll building tension, rising synth, quiet and teasing, stops short"},
+  {"name": "reveal", "s": 11.6, "e": 16.7, "style": "explosive triumphant arena pop chorus, claps, brass hits, sparkling synth, celebratory"},
+  {"name": "record", "s": 16.7, "e": 20.2, "style": "game-show tension, ticking hi-hats, climbing synth arpeggio, anticipation"},
+  {"name": "smash", "s": 20.2, "e": 24.3, "style": "record-breaking victory fanfare, big drums, chiptune level-up flourish, euphoric"},
+  {"name": "cities", "s": 24.3, "e": 27.7, "style": "wide epic soaring synth pads with bouncy bass, grand and playful"},
+  {"name": "twist", "s": 27.7, "e": 31.0, "style": "cheeky comic sting, pirate pizzicato returning, a sly little brass wah, then a ta-da"},
+  {"name": "ending", "s": 31.0, "e": 34.4, "style": "upbeat arena pop outro groove, claps and chiptune melody, cheeky button ending"}
+ ]}

@@ -29,6 +29,7 @@ import { GarageShort, GARAGE_FRAMES } from "./videos/garage/Short";
 import { EmmaShort, EMMA_FRAMES } from "./videos/emma/Short";
 import { FlipShort, FLIP_FRAMES } from "./videos/flip/Short";
 import { ShopsShort, SHOPS_FRAMES } from "./videos/shops/Short";
+import { ConcertShort, CONCERT_FRAMES } from "./videos/concert/Short";
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="HotpotShort" component={HotpotShort} durationInFrames={HOTPOT_FRAMES} fps={30} width={1080} height={1920} />
@@ -58,6 +59,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="EmmaShort" component={EmmaShort} durationInFrames={EMMA_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="GarageShort" component={GarageShort} durationInFrames={GARAGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="ShopsShort" component={ShopsShort} durationInFrames={SHOPS_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="ConcertShort" component={ConcertShort} durationInFrames={CONCERT_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FlipShort" component={FlipShort} durationInFrames={FLIP_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DuoShort" component={DuoShort} durationInFrames={DUO_FRAMES} fps={30} width={1080} height={1920} />
   </>

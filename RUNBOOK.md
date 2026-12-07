@@ -363,3 +363,13 @@ Repo-specific helpers for those steps:
 - Flying fx (bills) near the hook text clutter it: keep them below ~y 2.4 at hook framing and behind the characters (negative fwd in beside()).
 - Megaphone/props drawn off a raised hand can leave the 600-wide character canvas and get clipped (read as a flag): point them up.
 - Quiet news weekends: the research agent may find nothing top-tier; a primary results page + several trade outlets was accepted (flagged in SCRIPT.md).
+
+## Gotchas (from the concert short)
+- Reuse: `studio/src/videos/concert` = night floating game-island ARENA (giant stage, LED wall with swappable modes, truss, speaker stacks, additive
+  light-beam cones, crowd-from-above carpet, crowd row cards `fxCrowd`, edge lamps, floating gems) + day BEACH (sand/sea/palms/rock/chest);
+  toon.ts `mask` / `shades` / `captain` (pirate tricorn); cfx.ts record gauge with crown line + shards, skylines, spyglass, treasure map, controller.
+- A dark coat with gold buttons + a peaked cap with a star reads as POLICE: villain/captain = red coat + tricorn, no badge.
+- Confetti exclusion must be by camera ray (angle to the face), not a world box: near pieces project onto faces (a red strip over a mouth = gag).
+- Additive beams crossing a character card make it look ghostly: tilt beams outward, intensity ~0.15.
+- Celebrity stories: never draw the person or game IP; a generic giant avatar + the name once in narration only (never on screen / caption).
+- Night arena 2K render: ~6 min per 172-frame chunk (6 chunks, jobs=1) - the whole render took ~36 min.
