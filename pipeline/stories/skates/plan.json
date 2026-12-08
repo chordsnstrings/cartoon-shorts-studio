@@ -1,0 +1,13 @@
+{"length_s": 33.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "quirky little robot pet theme", "bouncy pizzicato strings, marimba, muted trumpet, tuba bass, light snare brushes, glockenspiel, ukulele", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.15, "style": "bouncy curious robot-pet theme, clumsy tuba steps, marimba, playful and surprising, ends on a bright hit"},
+  {"name": "street", "s": 4.15, "e": 8.9, "style": "sunny suburban walking groove, ukulele and pizzicato, tick-tock woodblock, light and curious, little climbing riff"},
+  {"name": "root", "s": 8.9, "e": 12.05, "style": "tiptoe pizzicato rolling along, growing suspense, stops short with a comic bonk"},
+  {"name": "second", "s": 12.05, "e": 15.05, "style": "short snare roll then a tiny triumphant brass fanfare, proud"},
+  {"name": "idea", "s": 15.05, "e": 19.05, "style": "breezy confident easy groove, whistling-style glockenspiel melody, relaxed"},
+  {"name": "catch", "s": 19.05, "e": 23.3, "style": "sneaky deadpan reveal, muted trombone wah, sly walking tuba, quiet and dry"},
+  {"name": "faster", "s": 23.3, "e": 26.3, "style": "frantic fast chase, racing strings and snare, comedic hurry"},
+  {"name": "reply", "s": 26.3, "e": 29.3, "style": "cheeky confident little march, determined, bouncy"},
+  {"name": "end", "s": 29.3, "e": 33.0, "style": "upbeat happy outro of the robot-pet theme, claps and glockenspiel, cheeky button ending"}
+ ]}

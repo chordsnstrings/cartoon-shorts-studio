@@ -373,3 +373,12 @@ Repo-specific helpers for those steps:
 - Additive beams crossing a character card make it look ghostly: tilt beams outward, intensity ~0.15.
 - Celebrity stories: never draw the person or game IP; a generic giant avatar + the name once in narration only (never on screen / caption).
 - Night arena 2K render: ~6 min per 172-frame chunk (6 chunks, jobs=1) - the whole render took ~36 min.
+
+## Gotchas (from the skates short)
+- Reuse: `studio/src/videos/skates/rivr.ts` = wheel-legged robot (cargo box on 4 IK legs with spoked wheels) that drives over real terrain via
+  story.ts `groundAt(x, z)` (kerb, van floor, stoop steps, root bump) with step look-ahead; build.ts `van()` (white delivery van, open back,
+  shelves of parcels) + stoop/door surround, world.ts inward-swinging 3D front door. Works for any delivery-robot / legged-vehicle story.
+- Side views of a 1.1 m robot in portrait need 4-5.5 m of distance (fov 40-46); closer, every still is a cropped box.
+- "Someone was right behind it" reveals: keep the person ~1.3 m to the side out of the tight shot, slide him in behind during the pull-back.
+- A card placed next to an open van door can land BEHIND the door slab (edge across the face): keep reactors on the sidewalk near the lens.
+- Two characters passing on the same ray merge (verifier: "riding it"): put the faster one in the near lane with a gap; draw hands on held props.
