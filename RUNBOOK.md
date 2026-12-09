@@ -382,3 +382,15 @@ Repo-specific helpers for those steps:
 - "Someone was right behind it" reveals: keep the person ~1.3 m to the side out of the tight shot, slide him in behind during the pull-back.
 - A card placed next to an open van door can land BEHIND the door slab (edge across the face): keep reactors on the sidewalk near the lens.
 - Two characters passing on the same ray merge (verifier: "riding it"): put the faster one in the near lane with a gap; draw hands on held props.
+
+## Gotchas (from the planet short)
+- Reuse: `studio/src/videos/planet` = lab (old control room) whose live wall screen draws a robot-face AI (build.ts `aiFace`: star/happy/work/
+  nervous/proud) + screen states (found ping, clock, old photo wall, frame stacking with a creeping dot, storage gauge, people icons); a volcano
+  SUMMIT (cinder ground + cones, sea of clouds, observatory dome with slit + tube); one painted dwarf-planet sphere; eyepiece with cross-hairs.
+- An "AI" character can live on a wall screen as a drawn face: no extra card, and screen inserts (camera ~2.4 m from the screen, fov 52) give
+  cheap, clear close-ups. Skip the seated student in insert shots: the insert camera sits where his card stands.
+- Fx cards 300 m out get fogged to nothing at night: put eyepiece/sky fx ~50 m along the camera's forward axis.
+- Verifier reads: white puffs round a planet = explosion (use a sparkle burst); an orange buttoned top = prison jumpsuit (toon Outfit
+  `buttons: "none"`); a beige cratered sphere = the Moon, an orange one = Mars (pink-beige reads Pluto-like).
+- Hook text at 3.95vh holds ~23 characters per line; "likely"/"probably" in the hook when the object is only a candidate.
+- Lab + summit + space short: ~7 min per 173-frame chunk at 2K (6 chunks, jobs=1), ~42 min total.
