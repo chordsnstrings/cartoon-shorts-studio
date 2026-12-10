@@ -1,0 +1,12 @@
+{"length_s": 31.5, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cheeky gadget-lab flavour", "pizzicato strings, bouncy bass, glockenspiel, marimba, ticking woodblock, muted brass stabs, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.8, "style": "triumphant comic fanfare over a fast mechanical ticking woodblock loop, glockenspiel sparkle, big brass hit at the end"},
+  {"name": "cracks", "s": 4.8, "e": 8.95, "style": "suspicious sneaky pizzicato with a nervous clarinet, a little glassy crack sound on the glockenspiel"},
+  {"name": "machine", "s": 8.95, "e": 13.6, "style": "busy mechanical cartoon groove: clockwork marimba ostinato, woodblock ticks, bouncy tuba, speeding up"},
+  {"name": "hinge", "s": 13.6, "e": 17.1, "style": "deadpan slowing-down groove, droopy trombone slide, the clockwork winding down"},
+  {"name": "repair", "s": 17.1, "e": 20.85, "style": "sudden comic stop then fiddly workshop tinkering, woodblock and plucks, a cheeky little fix"},
+  {"name": "million", "s": 20.85, "e": 24.55, "style": "celebratory comic fanfare, brass and glockenspiel, confetti energy, joyful"},
+  {"name": "years", "s": 24.55, "e": 27.35, "style": "gentle music-box waltz, time passing, warm and a bit wistful"},
+  {"name": "ending", "s": 27.35, "e": 31.5, "style": "warm playful outro, bouncy marimba and pizzicato melody, cheeky button ending"}
+ ]}

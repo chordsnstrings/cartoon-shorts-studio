@@ -394,3 +394,15 @@ Repo-specific helpers for those steps:
   `buttons: "none"`); a beige cratered sphere = the Moon, an orange one = Mars (pink-beige reads Pluto-like).
 - Hook text at 3.95vh holds ~23 characters per line; "likely"/"probably" in the hook when the object is only a candidate.
 - Lab + summit + space short: ~7 min per 173-frame chunk at 2K (6 chunks, jobs=1), ~42 min total.
+
+## Gotchas (from the folds short)
+- Reuse: `studio/src/videos/folds` = the duo streamer room turned into a test studio with a real 3D FOLDING RIG (world.ts: fixed left half +
+  right half on a pivot about a vertical hinge axis, inner-screen texture split across both halves by UV, back plate with camera bump, axle,
+  arm + pad, status LED; story.ts `rigAt(id, t)` open 0..1 / run) and a wall monitor GAUGE (static panel texture + emissive fill mesh scaled in
+  x + transparent tick overlay + a gold star that lights at 1.0, `gaugeAt`). Works for any "machine tests a gadget N times" story.
+- A 3D phone at true size is invisible in portrait: scale it ~2x (0.32 m halves) and keep cameras ~3 m out at fov 38-42 so rig + host fit.
+- Verifier reads: a grey bar with holes + knuckle = band-aid (draw a hinge as two leaves in a V with screws, fxHingeV); a red stick in a hand =
+  dynamite (cable = grey looping lead with plug + bright copper fray, held up beside the head); a dark box with a red light = detonator
+  (light-grey camera body); fold "crack" = bright line alone reads as a seam (add jagged white crack strokes).
+- fxShake ticks around a rig project onto a face behind it from a 3/4 camera (read as a cigarette): drop them in angled shots.
+- Wall monitors right of the host get cut by the portrait edge: keep any must-see element within ~0.5 m of the look line at 4 m.

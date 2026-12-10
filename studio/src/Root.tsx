@@ -19,6 +19,7 @@ import { RealityShort, REALITY_FRAMES } from "./videos/reality/Short";
 import { MercuryShort, MERCURY_FRAMES } from "./videos/mercury/Short";
 import { PizzaShort, PIZZA_FRAMES } from "./videos/pizza/Short";
 import { DuoShort, DUO_FRAMES } from "./videos/duo/Short";
+import { FoldsShort, FOLDS_FRAMES } from "./videos/folds/Short";
 import { DeliveryShort, DELIVERY_FRAMES } from "./videos/delivery/Short";
 import { FiredogShort, FIREDOG_FRAMES } from "./videos/firedog/Short";
 import { MillionShort, MILLION_FRAMES } from "./videos/million/Short";
@@ -66,5 +67,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="SkatesShort" component={SkatesShort} durationInFrames={SKATES_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="FlipShort" component={FlipShort} durationInFrames={FLIP_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DuoShort" component={DuoShort} durationInFrames={DUO_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="FoldsShort" component={FoldsShort} durationInFrames={FOLDS_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );
