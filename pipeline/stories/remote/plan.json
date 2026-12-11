@@ -1,0 +1,12 @@
+{"length_s": 34.5, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cosy living-room sitcom flavour with a techy twist", "pizzicato strings, bouncy bass, glockenspiel, marimba, ticking clock woodblock, muted brass stabs, light drums, little synth blips", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.3, "style": "impatient comic groove: repeated button-press synth blips, a ticking clock woodblock speeding up, waiting-room vibe, then a bright brass ta-da"},
+  {"name": "deaf", "s": 4.3, "e": 7.9, "style": "cheeky sitcom pizzicato, a little confused bassoon, playful"},
+  {"name": "cloud", "s": 7.9, "e": 13.1, "style": "airy dreamy glockenspiel and strings rising to the sky, then a comic power-down: a descending synth wobble and a stop"},
+  {"name": "froze", "s": 13.1, "e": 17.9, "style": "three comic stumbles: icy glass chimes, a droopy trombone, a silent beat, deadpan"},
+  {"name": "silent", "s": 17.9, "e": 22.3, "style": "slow sleepy waiting music, a lonely music-box melody, crickets-like plucks, time dragging"},
+  {"name": "fix", "s": 22.3, "e": 27.0, "style": "sneaky tiptoe pizzicato building up, then a triumphant cheeky fanfare with marimba and brass"},
+  {"name": "promise", "s": 27.0, "e": 30.0, "style": "light hopeful clockwork marimba, a little skeptical"},
+  {"name": "ending", "s": 30.0, "e": 34.5, "style": "warm playful outro, bouncy marimba and pizzicato melody, cheeky button ending"}
+ ]}

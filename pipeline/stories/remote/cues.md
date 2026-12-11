@@ -1,0 +1,46 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.3
+
+-   0.000  f   0  bed room
+-   0.430  f  13  button presses
+-   1.933  f  58  bed room
+-   2.830  f  85  clock whizz
+-   3.670  f 110  CHANNEL FLIP
+-   3.710  f 111  late ta-da chime
+-   4.300  f 129  bed room
+-   4.400  f 132  presses
+-   7.420  f 223  deaf pop
+-   7.900  f 237  bed sky
+-   8.380  f 251  signal bleeps
+-  10.060  f 302  calendar pop
+-  11.180  f 335  PLUG OUT clunk
+-  11.210  f 336  power down
+-  11.920  f 358  beacon whine
+-  13.100  f 393  bed room
+-  13.650  f 410  ICE
+-  14.900  f 447  app dies warble
+-  15.890  f 477  speaker listening bloop
+-  16.430  f 493  speaker off
+-  16.470  f 494  mute pop
+-  17.900  f 537  bed room
+-  18.000  f 540  loading ticks
+-  20.510  f 615  crickets
+-  21.100  f 633  bed room
+-  21.150  f 634  day/night pops
+-  22.500  f 675  bed room
+-  23.030  f 691  yank whoosh
+-  23.210  f 696  PLUG pulled
+-  24.010  f 720  wifi off
+-  25.000  f 750  bed room
+-  25.390  f 762  INSTANT FLIPS
+-  25.440  f 763  sparkle pops
+-  27.000  f 810  bed sky
+-  27.330  f 820  loop ticks
+-  28.320  f 850  POWER UP
+-  29.050  f 872  wake chime
+-  29.800  f 894  bed room
+-  30.980  f 929  wifi bleep
+-  32.100  f 963  send ding
+-  32.700  f 981  potato pop
+-  32.760  f 983  potato boing

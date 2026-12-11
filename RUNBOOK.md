@@ -406,3 +406,14 @@ Repo-specific helpers for those steps:
   (light-grey camera body); fold "crack" = bright line alone reads as a seam (add jagged white crack strokes).
 - fxShake ticks around a rig project onto a face behind it from a 3/4 camera (read as a cigarette): drop them in angled shots.
 - Wall monitors right of the host get cut by the portrait edge: keep any must-see element within ~0.5 m of the look line at 4 m.
+
+## Gotchas (from the remote short)
+- Reuse: `studio/src/videos/remote` = LIVING ROOM (buildLiving: couch, coffee table, side tables with hub + router + LEDs, TV with swappable
+  channel pictures `chanTex`/`tvAt`, wall clock with 3D hands `clockAt`, smart speaker ring) + SKY cloud island with a little server house
+  (racks on/off, 3D plug popping out of a socket, beacon) and remote_fx.ts (universal remote plain/ice/glow, cloud face, sun/moon, potato).
+- Seated cards (y 0.33) must stand IN FRONT of the couch seat edge, or the couch front hides the legs and they read as standing behind it.
+- Lambert-lit sphere clouds read as snowballs: flat MeshBasic white puffs (two tints), squashed y 0.6-0.7, inked.
+- A black plug lying sideways with a pow burst at its tip reads as a gun firing: white plug, drooping, sparkles not pows.
+- TV inserts in portrait: put companion props (clock) ABOVE the TV, not beside it; aim the camera at y ~1.6 so the TV + clock both fit.
+- "Instant result" beats on a screen need a cause in frame: a POV remote card in the lower foreground (0.75 m from the lens) + a burst per flip.
+- Icons above a small prop in front of a seated character land on the face: offset bubbles sideways along -cam.right.
