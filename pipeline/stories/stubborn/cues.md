@@ -1,0 +1,65 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -15.9
+
+-   0.000  f   0  PUSH thump hook 1
+-   0.000  f   0  crowd bed
+-   0.210  f   6  LAND clunk hook 1
+-   0.350  f  10  crowd whoa
+-   2.000  f  60  rise servo hook 1
+-   2.570  f  77  BOING back up hook 1
+-   2.600  f  78  crowd cheer
+-   2.920  f  88  push whoosh hook 2
+-   3.120  f  94  PUSH thump hook 2
+-   3.540  f 106  LAND clunk hook 2
+-   3.870  f 116  rise servo hook 2
+-   4.300  f 129  crowd cheer
+-   4.440  f 133  BOING back up hook 2
+-   4.850  f 146  flash whoosh
+-   7.641  f 229  LIVE bleep
+-   8.169  f 245  heart pops
+-   8.169  f 245  millions cheer
+-   8.504  f 255  start beeps
+-   9.404  f 282  GO beep
+-   9.504  f 285  robot steps
+-   9.554  f 287  runner steps
+-  10.404  f 312  crowd cheer
+-  10.487  f 315  bolt zap
+-  12.854  f 386  TAPE snap
+-  12.854  f 386  WIN cheer
+-  13.126  f 394  MEDAL ding
+-  14.909  f 447  tape measure zip
+-  15.089  f 453  ? pop
+-  16.471  f 494  bow servo
+-  16.821  f 505  bow chime
+-  18.497  f 555  move whoosh
+-  18.627  f 559  copy servo
+-  19.912  f 597  move whoosh
+-  20.042  f 601  copy servo
+-  20.372  f 611  move whoosh
+-  20.502  f 615  copy servo
+-  20.745  f 622  move whoosh
+-  20.874  f 626  move whoosh
+-  20.875  f 626  copy servo
+-  20.974  f 629  arms-up chime
+-  21.004  f 630  copy servo
+-  23.730  f 712  push whoosh test 1
+-  23.930  f 718  PUSH thump test 1
+-  24.412  f 732  crowd whoa
+-  24.472  f 734  LAND clunk test 1
+-  25.182  f 755  rise servo test 1
+-  25.752  f 773  BOING back up test 1
+-  25.785  f 774  crowd cheer
+-  25.818  f 775  push whoosh test 2
+-  26.018  f 781  PUSH thump test 2
+-  26.438  f 793  LAND clunk test 2
+-  26.701  f 801  rise servo test 2
+-  27.201  f 816  crowd cheer
+-  27.271  f 818  BOING back up test 2
+-  29.833  f 895  TOWEL whoosh
+-  30.639  f 919  crowd aww
+-  30.733  f 922  towel lands
+-  30.789  f 924  wave servo
+-  32.000  f 960  beckon servos
+-  33.086  f 993  crowd cheer
+-  33.086  f 993  send ding

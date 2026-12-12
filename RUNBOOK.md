@@ -417,3 +417,15 @@ Repo-specific helpers for those steps:
 - TV inserts in portrait: put companion props (clock) ABOVE the TV, not beside it; aim the camera at y ~1.6 so the TV + clock both fit.
 - "Instant result" beats on a screen need a cause in frame: a POV remote card in the lower foreground (0.75 m from the lens) + a burst per flip.
 - Icons above a small prop in front of a seated character land on the face: offset bubbles sideways along -cam.right.
+
+## Gotchas (from the stubborn short)
+- Reuse: `studio/src/videos/stubborn` = city PLAZA (running track + finish arch + hinged finish tape, boxing ring, foam mat, LED screen,
+  barriers, palms, glass towers), front-facing crowd rows (sfx.ts `fxCrowdF`), any-colour robots (neo.ts `col/acc`), and cast.ts `bot()`:
+  a robot knocked onto its back about its heels and springing back up (story.ts `knockAt`).
+- A person card can be leaned forward (sprinting) by setting `roll` on the Place that `person()` returns (it spins about the soles).
+- Things that LAND on the floor (towel) must switch to a flat floor card; an upright billboard lying on the ground reads as a box/bag.
+- Front-view toon arms are short and the head is huge: "punches" only read as arms out sideways; a copying robot reads best when both
+  strike the same big pose (arms up). Keep reach y >= ~470 or the hands vanish behind the head.
+- Portrait shots on a running track: lift the lens (~2.7 m) and look down so the two lanes separate vertically during an overtake.
+- A long hole after an eleven_v3 [laughs] tag isn't caught by MAX_GAP (it sits between lines): squeeze silences > 0.4 s by RMS over the
+  whole take. Alignment can be ~0.3 s early: cut words out by RMS dips, not by words.json times.
