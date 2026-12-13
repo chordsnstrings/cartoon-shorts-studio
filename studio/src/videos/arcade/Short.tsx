@@ -106,9 +106,9 @@ const HookText: React.FC<{ f: number }> = ({ f }) => {
   return (
     <AbsoluteFill style={{ alignItems: "center", justifyContent: "flex-start", paddingTop: "15.5%", opacity: a }}>
       <div style={{ transform: `scale(${pop})`, textAlign: "center", fontFamily: "Poppins, 'Noto Color Emoji', sans-serif", fontWeight: 700,
-        fontSize: "4.4vh", lineHeight: 1.12, color: "#ffffff", WebkitTextStroke: "0.75vh #241726", paintOrder: "stroke fill",
+        fontSize: "4.1vh", lineHeight: 1.12, color: "#ffffff", WebkitTextStroke: "0.75vh #241726", paintOrder: "stroke fill",
         textShadow: "0 0.5vh 0 #241726", letterSpacing: "-0.02em", width: "96%" }}>
-        {HOOK.map((l, i) => <div key={i} style={{ color: i === 1 ? "#ffd84a" : "#ffffff" }}>{l}</div>)}
+        {HOOK.map((l, i) => <div key={i} style={{ color: i === 1 ? "#ffd84a" : "#ffffff", whiteSpace: "nowrap" }}>{l}</div>)}
       </div>
     </AbsoluteFill>
   );

@@ -429,3 +429,17 @@ Repo-specific helpers for those steps:
 - Portrait shots on a running track: lift the lens (~2.7 m) and look down so the two lanes separate vertically during an overtake.
 - A long hole after an eleven_v3 [laughs] tag isn't caught by MAX_GAP (it sits between lines): squeeze silences > 0.4 s by RMS over the
   whole take. Alignment can be ~0.3 s early: cut words out by RMS dips, not by words.json times.
+
+## Gotchas (from the arcade short)
+- Reuse: `studio/src/videos/arcade` = SERVER ROOM (buildArcade: raised-floor tiles, 16 racks with blinking LED fronts, cable tray, ceiling strips)
+  + six ARCADE CABINETS (side art, slanted panel, joystick/buttons, coin door, marquee; per-cabinet screen material swapped per frame from
+  screens.ts pixel-art textures: tetris/pong-with-digits/frog/invaders/breakout/dungeon/prize key/alarm), hinged rack door, red alarm beacons with
+  additive beams, afx.ts game icons + golden key + bubbles + siren, agent.ts robots with `hoodie` and spiral/heart/droop faces.
+- Hook text and caption carry no game names (Tetris is a trademark); narration may say them. Keep hook lines `whiteSpace: nowrap` at ~4.1vh or a
+  trailing emoji wraps onto its own line.
+- Robot "playing" a cabinet: stand the card just LEFT of the cabinet front (x - 0.52, z + 0.78) and reach the near arm (ra ~84) right; a camera
+  from the front-right sees face + screen. Anything held must sit at the hand point of the CURRENT arm pose (ra 150 -> canvas ~485,515).
+- An end-of-row cabinet hides a robot standing behind the row from front cameras: shoot the rack aisle from the side wall.
+- Additive alarm beams at head height wash faces pink; lift them above the heads and keep the red multiply overlay to the alarm beat only.
+- The auditor flagged the classic 8x11 invader sprite as a small IP-likeness risk: draw your own alien shapes next time.
+- 1035 frames at 2K: 6 chunks x ~10-14 min (jobs=1); re-rendering one chunk = delete its seg + .done and rerun final.sh.
