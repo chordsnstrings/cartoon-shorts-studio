@@ -1,0 +1,12 @@
+{"length_s": 34.5, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score with retro 8-bit chiptune video game flavour", "square-wave chiptune leads, arpeggios, bouncy bass, pizzicato strings, light drums, sneaky tiptoe percussion", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.6, "style": "energetic retro arcade chiptune groove, fast arpeggios, button-mashing bleeps, cheeky and bright"},
+  {"name": "cloud", "s": 4.6, "e": 9.55, "style": "sneaky tiptoe pizzicato with chiptune blips, six little rising bleeps, then a sparkly treasure ta-da"},
+  {"name": "fast", "s": 9.55, "e": 13.6, "style": "quick heist-movie spy bass line on chiptune, a clunk, then a dreamy love-struck glissando"},
+  {"name": "tetris", "s": 13.6, "e": 16.95, "style": "dizzy looping chiptune riff spinning faster and faster, comic"},
+  {"name": "pong", "s": 16.95, "e": 20.6, "style": "smug bouncy ping-pong chiptune, back and forth bleeps, a little victory fanfare"},
+  {"name": "dungeon", "s": 20.6, "e": 25.25, "style": "slow sleepy 8-bit dungeon music, droopy tuba-like bass, swampy bubbling, time dragging"},
+  {"name": "twist", "s": 25.25, "e": 28.7, "style": "mysterious tense build with ticking chiptune, a shiny treasure sparkle, suspense rising"},
+  {"name": "alarm", "s": 28.7, "e": 34.5, "style": "comic alarm-siren synth stabs and frantic chiptune, then settling into a playful bouncy 8-bit outro with a cheeky button ending"}
+ ]}
