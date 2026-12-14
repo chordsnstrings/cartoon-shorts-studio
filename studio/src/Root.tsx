@@ -10,6 +10,7 @@ import { ButterShort, BUTTER_FRAMES } from "./videos/butter/Short";
 import { DroneShort, DRONE_FRAMES } from "./videos/drone/Short";
 import { KeiShort, KEI_FRAMES } from "./videos/kei/Short";
 import { CatchShort, CATCH_FRAMES } from "./videos/catch/Short";
+import { BargeShort, BARGE_FRAMES } from "./videos/barge/Short";
 import { AwardsShort, AWARDS_FRAMES } from "./videos/awards/Short";
 import { OutageShort, OUTAGE_FRAMES } from "./videos/outage/Short";
 import { TrolleyShort, TROLLEY_FRAMES } from "./videos/trolley/Short";
@@ -47,6 +48,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="DroneShort" component={DroneShort} durationInFrames={DRONE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="KeiShort" component={KeiShort} durationInFrames={KEI_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="CatchShort" component={CatchShort} durationInFrames={CATCH_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="BargeShort" component={BargeShort} durationInFrames={BARGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="AwardsShort" component={AwardsShort} durationInFrames={AWARDS_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="OutageShort" component={OutageShort} durationInFrames={OUTAGE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="TrolleyShort" component={TrolleyShort} durationInFrames={TROLLEY_FRAMES} fps={30} width={1080} height={1920} />

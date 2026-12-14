@@ -1,0 +1,11 @@
+{"length_s": 33.33, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "seafaring sea-shanty flavour meets space adventure", "accordion, pizzicato strings, tuba, glockenspiel, brass stabs, light drums, timpani", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 3.4, "style": "big cheeky cartoon fanfare with a ship's horn-like brass blast and timpani, amazed and funny"},
+  {"name": "voyage", "s": 3.4, "e": 8.6, "style": "bouncy sea-shanty: accordion and tuba oom-pah, rolling waves feel, adventurous"},
+  {"name": "name", "s": 8.6, "e": 11.6, "style": "cheeky wink: sly pizzicato and a little glockenspiel sting, comic pause"},
+  {"name": "river", "s": 11.6, "e": 15.6, "style": "tugboat chug: playful bassoon and tuba, then a puzzled descending woodwind run"},
+  {"name": "cart", "s": 15.6, "e": 21.2, "style": "slow heavy comic march: plodding tuba and snare, a giant crawling forward, building grandeur"},
+  {"name": "welcome", "s": 21.2, "e": 26.1, "style": "warm deadpan welcome: gentle strings and a cosy lounge feel, polite and dry"},
+  {"name": "ending", "s": 26.1, "e": 33.33, "style": "hopeful playful outro, bouncy pizzicato and glockenspiel shanty melody, rising space-launch feel, cheeky button ending"}
+ ]}

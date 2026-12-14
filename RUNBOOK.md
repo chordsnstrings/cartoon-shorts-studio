@@ -443,3 +443,13 @@ Repo-specific helpers for those steps:
 - Additive alarm beams at head height wash faces pink; lift them above the heads and keep the red multiply overlay to the alarm beat only.
 - The auditor flagged the classic 8x11 invader sprite as a small IP-likeness risk: draw your own alien shapes next time.
 - 1035 frames at 2K: 6 chunks x ~10-14 min (jobs=1); re-rendering one chunk = delete its seg + .done and rerun final.sh.
+
+## Gotchas (from the barge short)
+- Reuse: `studio/src/videos/barge` has `makeBooster()` (lying/standing booster with an open 33-socket engine end), a roll-on barge with saddles,
+  `makeTug()`, a many-wheeled transporter (wheels spin from distance), buildPort (turn basin + quay), buildLand (road + black hangar with an open
+  door), buildBeach (pad seen across an inlet at sunset), and cast.ts `along(id, depth, lat, y)` + `popIcon()`.
+- A long horizontal hero (56 m booster) never fits a portrait frame side-on: look along it at ~50 deg from ~95 m, or from high above along its axis.
+- `cyl()` makes CLOSED cylinders: a decal disc inside a skirt is hidden by the skirt's cap; put it just below the cap.
+- Far props at sunset (400 m) wash out in golden fog + backlight: fog x3 for that place, sun az ~55, narrower fov.
+- Verifier reads: round pink puffs = cupcakes (draw slippers side-on with a sole and toe); a thin yellow crescent = boomerang (fat banana + stem).
+- Shallow news day: a research agent with the full criteria found 2 qualifying stories in ~7 min; a more viral one (cat vs robotaxi) was 3.5 days old.
