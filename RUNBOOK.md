@@ -453,3 +453,17 @@ Repo-specific helpers for those steps:
 - Far props at sunset (400 m) wash out in golden fog + backlight: fog x3 for that place, sun az ~55, narrower fov.
 - Verifier reads: round pink puffs = cupcakes (draw slippers side-on with a sole and toe); a thin yellow crescent = boomerang (fat banana + stem).
 - Shallow news day: a research agent with the full criteria found 2 qualifying stories in ~7 min; a more viral one (cat vs robotaxi) was 3.5 days old.
+
+## Gotchas (from the degree short)
+- Reuse: `studio/src/videos/degree` = GRADUATION stage on a campus (`buildCampus`), student ROOM with a desk + landscape monitor that faces the lens
+  (screens.ts live canvas: course portal, essay with typos, professor video call, slider form), professor's OFFICE; toon hat "grad" + `glasses` + `bun`;
+  robot `gown` / `grad` / `ant` (antenna that grows when it lies); dgfx.ts diploma, flying caps, cue card, halo, graduates seen from behind.
+- Three characters across a portrait frame need x within +-0.85 m at 3.8 m (fov 55); a monitor with a character on each side: lens ~3.4 m from the desk.
+- Empty floor in the lower third: two rows of heads from behind (card y 0.8, z 1.3-1.7, lens 3.4-4 m out) fill it under the TikTok UI.
+- Tall portrait rooms: 4.3 m walls with lanterns/string lights instead of a 3 m ceiling (a flat grey ceiling fills the top third).
+- Hook text: no bunting/props behind it; letterSpacing 0 + wordSpacing 0.12em at 3.85vh keeps words apart.
+- Verifier reads: a pow star next to a head = a punch; a star on a rod's tip = a lit fuse; a bar chart in a dotted bubble = the nearest head's thought.
+- A far-arm `le` bends the OPPOSITE way to `re`: to hold something at the chest use la 42 / le 80 and ra 42 / re -80.
+- Several polling Bash calls in one message run in parallel: send one poll per message. 1026 frames at 2K: 6 chunks x ~6 min (jobs=1).
+- A cast function that switches content at a mid-shot hard cut must flip on the SAME frame as the CAMS `cut` key: `at()` leads by 2 frames, so
+  compare both as frame numbers and check the frame just before the cut (one empty frame slipped past the QA script).

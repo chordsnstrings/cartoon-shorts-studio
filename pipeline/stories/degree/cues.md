@@ -1,0 +1,57 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.0
+
+-   0.000  f   0  APPLAUSE
+-   0.000  f   0  bed campus
+-   0.000  f   0  party pop
+-   0.150  f   4  caps fly
+-   2.000  f  60  diploma shine
+-   2.980  f  89  nervous squeak
+-   3.240  f  97  wink ding
+-   3.933  f 118  bed room
+-   4.100  f 123  typing
+-   5.410  f 162  cap pop
+-   7.300  f 219  he hops aside
+-   7.400  f 222  course ticks
+-   7.570  f 227  ROBOT pops in
+-   7.850  f 236  frantic typing
+-   9.100  f 273  ice-cream lick
+-   9.567  f 287  bed room
+-  10.890  f 327  bubble pop
+-  11.350  f 340  bar drops
+-  12.160  f 365  night cap poof
+-  12.350  f 370  sleepy warble
+-  13.000  f 390  clumsy keys
+-  13.080  f 392  red squiggles
+-  13.660  f 410  TYPO stamp
+-  14.633  f 439  bed office
+-  14.700  f 441  page rustle
+-  15.300  f 459  hearts
+-  16.620  f 499  robot peeks
+-  17.800  f 534  ice clink
+-  17.900  f 537  fizz
+-  18.633  f 559  bed room
+-  18.680  f 560  call ring
+-  19.450  f 584  robot tiptoes
+-  20.450  f 614  listening
+-  21.520  f 646  cue card
+-  21.660  f 650  he reads
+-  23.433  f 703  bed room
+-  23.550  f 706  form ding
+-  24.250  f 728  panic beeps
+-  25.080  f 752  slider zips to zero
+-  25.150  f 754  ANTENNA grows
+-  25.320  f 760  halo ding
+-  25.867  f 776  bed campus
+-  26.028  f 781  22 books
+-  27.800  f 834  applause
+-  28.100  f 843  diploma shine
+-  29.070  f 872  RECORD SCRATCH
+-  29.380  f 881  awkward warble
+-  30.020  f 901  cobweb creak
+-  30.967  f 929  bed campus
+-  31.050  f 932  tug of war
+-  31.070  f 932  ? pop
+-  32.540  f 976  send whoosh
+-  32.740  f 982  send ding

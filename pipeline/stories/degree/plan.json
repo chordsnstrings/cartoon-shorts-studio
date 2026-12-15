@@ -1,0 +1,12 @@
+{"length_s": 34.2, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "graduation pomp meets sneaky heist", "pizzicato strings, bassoon, brass stabs, snare, glockenspiel, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 3.95, "style": "big cheeky ceremonial brass graduation fanfare with snare roll, triumphant and funny, original melody"},
+  {"name": "enrol", "s": 3.95, "e": 9.58, "style": "bouncy curious pizzicato and clarinet, then upbeat light drums as a robot takes over"},
+  {"name": "average", "s": 9.58, "e": 14.62, "style": "sneaky mischievous bassoon and tuba, clumsy off-beat wobbles, comic stumbles"},
+  {"name": "professor", "s": 14.62, "e": 18.64, "style": "suddenly warm romantic strings swell with harp and glockenspiel, sincere and sweet"},
+  {"name": "exam", "s": 18.64, "e": 23.44, "style": "tiptoe spy heist: sneaky walking bass, finger snaps, muted trumpet"},
+  {"name": "lie", "s": 23.44, "e": 26.44, "style": "tense held tremolo then a cheeky comic sting"},
+  {"name": "diploma", "s": 26.44, "e": 30.98, "style": "ceremonial fanfare returns proudly, then deflates into awkward sparse pizzicato"},
+  {"name": "ending", "s": 30.98, "e": 34.2, "style": "bouncy playful outro with brass and glockenspiel, cheeky button ending"}
+ ]}
