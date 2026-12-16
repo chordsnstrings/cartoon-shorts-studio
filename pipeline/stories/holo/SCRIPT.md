@@ -1,8 +1,8 @@
-# holo — a video call with no camera on you: the AI guesses your face from your voice (2026-12-17 run, 12-17 02:00 UTC)
+# holo — a video call with no camera on you: the AI guesses your face from your voice (2026-12-17 run, 12-16 22:00 UTC)
 Category: gadgets / wearables (smart glasses), first time. Rotation: AI education 12-16, space 12-15, AI security 12-14, robots 12-13, smart home 12-12.
 Event = the early-access rollout of hologram calls on Meta Ray-Ban Display (v131, reported 16 Dec 2026, "this week"); announced Sept 2026.
 Rejected: a driverless Cybercab on Miami Beach's pedestrian Beachwalk (16 Dec, ~10 am local): more viral, but only NBC 6 South Florida had it at
-02:30 UTC. A cat blocking a Cybercab (11 Dec) and mealworm e-skin (13 Dec) were too old. If more outlets confirm the beach story by the next run, it is the first pick.
+22:30 UTC (90 min after it broke). A cat blocking a Cybercab (11 Dec) and mealworm e-skin (13 Dec) were too old. If more outlets confirm the beach story by the next run, it is the first pick.
 
 ## Facts
 - Some early-access users of the display glasses can now make WhatsApp video calls as a "hologram" of themselves (Gizmodo, Android Central 16 Dec).

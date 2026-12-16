@@ -477,5 +477,5 @@ Repo-specific helpers for those steps:
 - Man + 0.84 m phone in portrait: man x -0.42, phone x 0.53, lens ~3.2 m out, fov 54. Anything closer crops one of them by the end of the push-in.
 - A character entering during a close shot: slide it in from > 1 m to the side; popping at its mark reads as a glitch at the frame edge.
 - A white ghost icon = a messenger logo to the verifier; never show an active camera button when the story says there is no camera.
-- Topic: the most viral candidate often has ONE source at 02:00 UTC (local TV). The 2-source rule stands: take the next one and log the runner-up.
+- Topic: the most viral candidate often has ONE source at run time (22:00 UTC) (local TV). The 2-source rule stands: take the next one and log the runner-up.
 - Room shorts at 2K: ~7.5 min per 176-frame chunk (6 chunks, jobs=1).
