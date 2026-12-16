@@ -467,3 +467,15 @@ Repo-specific helpers for those steps:
 - Several polling Bash calls in one message run in parallel: send one poll per message. 1026 frames at 2K: 6 chunks x ~6 min (jobs=1).
 - A cast function that switches content at a mid-shot hard cut must flip on the SAME frame as the CAMS `cut` key: `at()` leads by 2 frames, so
   compare both as frame numbers and check the frame just before the cut (one empty frame slipped past the QA script).
+
+## Gotchas (from the holo short)
+- Reuse: `studio/src/videos/holo` = LIVING ROOM without a desk + a giant live PHONE (stand or desk) showing a toon caller, outfit parade + poof, smart glasses,
+  eye roll, face cards. Works for any "what they see vs. what is real" story (video calls, filters, avatars).
+- World ink vanishing for the first frames of a shot (then a thin line sweeping across) = the lens starts OUTSIDE a room: the back-face-culled front wall is
+  invisible in the picture but not to the double-sided ink pass. Keep cameras inside, or build that room with `room(..., front = false)`.
+- `bodyFront` adult: crown at design y ~198, head centre ~309, chin ~420, torso bottom ~664 (eyes ~1.3 m at MAN scale). Use these to place heads in screens/cards.
+- Man + 0.84 m phone in portrait: man x -0.42, phone x 0.53, lens ~3.2 m out, fov 54. Anything closer crops one of them by the end of the push-in.
+- A character entering during a close shot: slide it in from > 1 m to the side; popping at its mark reads as a glitch at the frame edge.
+- A white ghost icon = a messenger logo to the verifier; never show an active camera button when the story says there is no camera.
+- Topic: the most viral candidate often has ONE source at 02:00 UTC (local TV). The 2-source rule stands: take the next one and log the runner-up.
+- Room shorts at 2K: ~7.5 min per 176-frame chunk (6 chunks, jobs=1).

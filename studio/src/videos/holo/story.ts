@@ -76,7 +76,7 @@ export const screenAt = (id: number, t: number): Scr => {
     return { m: "scan", robe: !at(t, DRESS_T), expr: q ? flap : sm ? "grin" : "smile", blink: sm ? 0 : blink, facing: sm ? 0 : at(t, W.head) ? 1 : at(t, W.turn) ? -1 : 0, line: r2(0.5 + 0.5 * Math.sin(t * 4), 30), prog: r2(clamp01((t - W.scan) / (W.quest + 0.35 - W.scan)), 40), flash: fl(t, W.smile + 0.04) }; }
   if (id === 4) return at(t, W.guesses) ? call(FACES[guessAt(t)], { tilt: 0 }) : call(flap);
   if (id === 5) return call(at(t, W.it) ? "grin" : "smile", { tilt: Math.round(5 * Math.sin(t * 3)) });
-  if (id === 6) return at(t, W.rescan) ? call("shock", { robe: true, flash: fl(t, W.rescan), tilt: 0, blink: 0 }) : call(flap);
+  if (id === 6) return at(t, W.rescan) ? call("shock", { robe: true, flash: fl(t, W.rescan - 2 / FPS - 0.001), tilt: 0, blink: 0 }) : call(flap);
   if (id === 7) return call(at(t, W.nice) ? "grin" : flap, { notice: r2(smooth((t - W.notice + 0.14) / 0.28)) });
   return call(at(t, W.send2) ? "grin" : flap, { wave: r2(Math.sin(t * 8), 8) });
 };

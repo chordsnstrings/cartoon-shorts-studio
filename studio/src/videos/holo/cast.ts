@@ -325,7 +325,7 @@ const guess = (cam: CamInfo, out: Stage, t: number) => {
   if (at(t, W.no) && t < W.ai2 + 0.1) { const k = pop(t - W.no + 0.04, 1.2) * (at(t, W.ai2 - 0.1) ? Math.max(0.01, 1 - (t - W.ai2 + 0.17) / 0.2) : 1); fx1(out, "camno", 320, 320, fxCamNo, P[0] + 0.52, 1.74 + 0.02 * Math.sin(t * 5), P[2], 0.45 * k, 0.45 * k, 0.05 * Math.sin(t * 4)); }
   if (!ai) return;
   const u = smooth((t - W.ai2 + 0.25) / 0.3), n = guessAt(t), hr = at(t, W.hears);
-  robot(cam, out, B, 0.35 * Math.sin(Math.PI * Math.min(1, u)) * (u < 1 ? 1 : 0), { ...BOT, ...DJ, la: 24, le: 20, ra: gs ? 112 : 30, re: gs ? 30 : 30, face: gs ? (["wide", "star", "droop"] as const)[n - 1] : hr ? "closed" : "happy", head: hr && !gs ? 8 * Math.sin(t * 8) : gs ? 8 * (n % 2 ? 1 : -1) : 0, sway: gs ? 4 * (n % 2 ? 1 : -1) : 0 }, t, 1);
+  robot(cam, out, [B[0] + 1.15 * (1 - u), 0, B[2]], 0.22 * Math.sin(Math.PI * u), { ...BOT, ...DJ, la: 24, le: 20, ra: gs ? 112 : 30, re: gs ? 30 : 30, face: gs ? (["wide", "star", "droop"] as const)[n - 1] : hr ? "closed" : "happy", head: hr && !gs ? 8 * Math.sin(t * 8) : gs ? 8 * (n % 2 ? 1 : -1) : 0, sway: gs ? 4 * (n % 2 ? 1 : -1) : 0 }, t, 1);
   if (hr) { const a = onCard(cam.pos, P[0], P[1], P[2], 440, 290, MAN, 0.2); waves(cam, out, t, a, [B[0] - 0.36, 1.2, B[2] + 0.1], 2, 0.36, 1.5); }
   if (gs) for (let i = 0; i < 3; i++) { // three guess cards in a row above its head; the chosen one jumps up with a gold frame
     const on = n === i + 1, d = (t - W.guesses + 0.07) % 0.3, k = pop(t - W.guesses + 0.1 - 0.04 * i, 1.1) * (on ? 1.22 - 0.08 * Math.min(1, d / 0.15) : 0.84), w = 0.36 * k;

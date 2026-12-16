@@ -17,6 +17,7 @@ LUFS mix -15.0, TP -1.2 dBTP, voice -16.3
 -   8.260  f 248  holo hum
 -   9.367  f 281  bed
 -   9.570  f 287  scan ticks
+-   9.820  f 295  suit poof
 -  10.860  f 326  head turn
 -  11.360  f 341  head turn
 -  12.160  f 365  SMILE flash

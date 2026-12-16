@@ -9,7 +9,7 @@ import { LIGHTS, LOOK, LightPreset } from "./lights";
 import { TONE, CHAR, untone } from "./shade";
 import { NOINK } from "./ink";
 import { Pool, Actor, Fx, stage } from "./cast";
-import { FPS, SHOTS, camAt, ShotDef, PH, phoneAt, screenAt } from "./story";
+import { FPS, SHOTS, camAt, ShotDef, PH, W, phoneAt, screenAt } from "./story";
 
 const glowTex = () => ctex("glowDisc", 256, 256, (g) => {
   const gr = g.createRadialGradient(128, 128, 0, 128, 128, 128);
@@ -121,7 +121,7 @@ export class World {
 
     // ---- moving parts ----
     drawScreen(screenAt(id, t));
-    const pp = phoneAt(id); this.phone.visible = id !== 2; this.stand.visible = id !== 2 && !pp.desk;
+    const pp = phoneAt(id); const on = id !== 2 && !(id === 4 && t < W.ai2 - 0.25); /* hidden while the close shot grazes it */ this.phone.visible = on; this.stand.visible = on && !pp.desk;
     this.phone.position.set(pp.x, pp.y, pp.z); this.phone.rotation.set(0, pp.ry, 0); this.phone.scale.setScalar(pp.s);
     this.stand.position.set(pp.x, 0, pp.z - 0.06);
 

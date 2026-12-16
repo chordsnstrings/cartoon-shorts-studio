@@ -105,12 +105,12 @@ const concreteTex = () => ctex("concrete", 512, 512, (g, r) => {
 export const cyl = (r0: number, r1: number, h: number, seg = 32) => { const g = new THREE.CylinderGeometry(r1, r0, h, seg); g.translate(0, h / 2, 0); return g; };
 const At = (x: number, y: number, z: number, rx = 0, ry = 0, rz = 0) => new THREE.Matrix4().compose(V(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz)), V(1, 1, 1));
 /** an indoor room box (floor, 4 walls, ceiling), all faces pointing in */
-const room = (b: Batch, cx: number, w: number, d: number, h: number, floor: THREE.Material, wall: THREE.Material, ceil: THREE.Material, tile = 1) => {
+const room = (b: Batch, cx: number, w: number, d: number, h: number, floor: THREE.Material, wall: THREE.Material, ceil: THREE.Material, tile = 1, front = true) => {
   const x0 = cx - w / 2, x1 = cx + w / 2, z0 = -d / 2, z1 = d / 2;
   b.add(floorQ(x0, x1, z0, z1, 0, tile), floor, undefined, false);
   b.add(quad(V(x0, h, z0), V(x1, h, z0), V(x1, h, z1), V(x0, h, z1), w / 2, d / 2), ceil, undefined, false);
   b.add(wallZ(x0, x1, 0, h, z0, 2), wall, undefined, false);
-  b.add(wallZ(x0, x1, 0, h, z1, 2, true), wall, undefined, false);
+  if (front) b.add(wallZ(x0, x1, 0, h, z1, 2, true), wall, undefined, false); // off when a lens sits behind it: the double-sided ink pass would see only this wall
   b.add(wallX(z0, z1, 0, h, x0, 2), wall, undefined, false);
   b.add(wallX(z0, z1, 0, h, x1, 2, true), wall, undefined, false);
 };
@@ -190,7 +190,7 @@ export const buildRoom = (root: THREE.Object3D) => {
 /** the professor's office (x 1600): wood floor, green wall, two walls of books, an arched window, a globe, a desk with a lamp */
 export const buildOffice = (root: THREE.Object3D) => {
   const b = new Batch(), X = OFFICE, Z = -2.6;
-  room(b, X, 5.4, 5.2, 4.3, lam("ofFloor", () => ({ map: rep(plankTex("ofPlank", "#a8693c"), 1, 1) })), lam("ofWall", () => ({ map: stripeWall("ofWallT", "#7d8fb8", "#7486b0") })), lam("rmCeil", () => ({ color: "#f3eee4" })), 1.6);
+  room(b, X, 5.4, 5.2, 4.3, lam("ofFloor", () => ({ map: rep(plankTex("ofPlank", "#a8693c"), 1, 1) })), lam("ofWall", () => ({ map: stripeWall("ofWallT", "#7d8fb8", "#7486b0") })), lam("rmCeil", () => ({ color: "#f3eee4" })), 1.6, false);
   const wood = lam("ofWood", () => ({ color: "#8a5230" })), white = lam("cWhite", () => ({ color: "#f4efe4" }));
   const bc = ["#c8443c", "#3f6fb5", "#e0b040", "#3f8a78", "#7a4a8c", "#efe4cc", "#d9804a"];
   const shelf = (x0: number, x1: number) => {
