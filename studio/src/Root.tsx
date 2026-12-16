@@ -38,6 +38,7 @@ import { ShopsShort, SHOPS_FRAMES } from "./videos/shops/Short";
 import { ConcertShort, CONCERT_FRAMES } from "./videos/concert/Short";
 import { SkatesShort, SKATES_FRAMES } from "./videos/skates/Short";
 import { ArcadeShort, ARCADE_FRAMES } from "./videos/arcade/Short";
+import { HoloShort, HOLO_FRAMES } from "./videos/holo/Short";
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="HotpotShort" component={HotpotShort} durationInFrames={HOTPOT_FRAMES} fps={30} width={1080} height={1920} />
@@ -78,5 +79,6 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="ArcadeShort" component={ArcadeShort} durationInFrames={ARCADE_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="StubbornShort" component={StubbornShort} durationInFrames={STUBBORN_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="DegreeShort" component={DegreeShort} durationInFrames={DEGREE_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="HoloShort" component={HoloShort} durationInFrames={HOLO_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

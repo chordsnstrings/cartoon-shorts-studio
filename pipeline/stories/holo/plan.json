@@ -1,0 +1,12 @@
+{"length_s": 35.2, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "quirky retro sci-fi meets morning sitcom", "pizzicato strings, clarinet, theremin touches, glockenspiel, light drums, upright bass", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 5.8, "style": "bright cheeky sitcom groove with a sly theremin slide, immediate energy, original melody"},
+  {"name": "glasses", "s": 5.8, "e": 9.36, "style": "sparkling futuristic reveal, shimmering synth arpeggio and glockenspiel over light drums"},
+  {"name": "scan", "s": 9.36, "e": 13.9, "style": "photo-booth bounce, pizzicato strings with camera-like rhythmic stops"},
+  {"name": "guess", "s": 13.9, "e": 20.04, "style": "sneaky curious walking bass and clarinet, then comic quick switching stabs"},
+  {"name": "eyeroll", "s": 20.04, "e": 23.04, "style": "tiptoe hush with lazy muted trombone, then a deadpan pause"},
+  {"name": "outfit", "s": 23.04, "e": 27.85, "style": "fashion runway disco strut, funky and silly"},
+  {"name": "boss", "s": 27.85, "e": 30.85, "style": "suspenseful tremolo, then a comic deflating bassoon"},
+  {"name": "ending", "s": 30.85, "e": 35.2, "style": "bouncy happy outro with theremin and glockenspiel, cheeky button ending"}
+ ]}

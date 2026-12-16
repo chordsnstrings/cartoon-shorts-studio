@@ -1,0 +1,57 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.3
+
+-   0.000  f   0  bed
+-   0.000  f   0  call pop
+-   0.050  f   2  call connects
+-   0.180  f   5  cereal crunch
+-   2.340  f  70  arms wide
+-   3.070  f  92  look around
+-   4.780  f 143  ? pops
+-   4.780  f 143  FACE ROULETTE
+-   5.767  f 173  bed
+-   6.400  f 192  glasses lift
+-   6.900  f 207  glasses shine
+-   8.040  f 241  HOLOGRAM on
+-   8.260  f 248  holo hum
+-   9.367  f 281  bed
+-   9.570  f 287  scan ticks
+-  10.860  f 326  head turn
+-  11.360  f 341  head turn
+-  12.160  f 365  SMILE flash
+-  12.200  f 366  tooth ding
+-  12.690  f 381  ? bubble
+-  13.450  f 404  scan done
+-  13.933  f 418  bed
+-  14.100  f 423  yawn
+-  14.940  f 448  NO CAMERA stamp
+-  16.630  f 499  robot hops in
+-  17.350  f 520  voice waves
+-  18.680  f 560  FACE CARDS
+-  20.067  f 602  bed
+-  20.620  f 619  EYE ROLL
+-  20.620  f 619  hologram sparkles
+-  21.700  f 651  robot pops up
+-  22.070  f 662  shrug
+-  23.067  f 692  bed
+-  23.350  f 700  OUTFIT poof
+-  23.520  f 706  sleepy
+-  24.000  f 720  OUTFIT poof
+-  24.190  f 726  rubber ring squeak
+-  24.850  f 745  OUTFIT poof
+-  25.080  f 752  icy ting
+-  25.650  f 770  OUTFIT poof
+-  27.100  f 813  RESCAN flash
+-  27.220  f 817  uh-oh slide
+-  27.867  f 836  bed
+-  28.960  f 869  NOTICE ding
+-  29.870  f 896  record scratch
+-  30.200  f 906  stare creak
+-  30.800  f 924  bed
+-  30.900  f 927  ? pop
+-  31.300  f 939  crunch
+-  31.800  f 954  crunch
+-  32.450  f 974  send whoosh
+-  32.650  f 980  send ding
+-  34.600  f1038  button
