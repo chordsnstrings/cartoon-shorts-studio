@@ -479,3 +479,14 @@ Repo-specific helpers for those steps:
 - A white ghost icon = a messenger logo to the verifier; never show an active camera button when the story says there is no camera.
 - Topic: the most viral candidate often has ONE source at run time (22:00 UTC) (local TV). The 2-source rule stands: take the next one and log the runner-up.
 - Room shorts at 2K: ~7.5 min per 176-frame chunk (6 chunks, jobs=1).
+
+## Gotchas (from the beachcab short)
+- Reuse: `studio/src/videos/beachcab` = sunny PROMENADE (pavers, dunes, sea, deco hotels, access road, path sign), `makeTaxi()` robotaxi with an
+  LED FACE (`faceAt`: happy/shock/sad/love/wink...), `makeBike()`, `makeFence()` digital fence, arching-frond `palm()`. A vehicle with a face carries the
+  story without extra cards: reuse it for any self-driving / robot-car day.
+- A prop between the lens and the vehicle's face kills the gag: offset them sideways (~0.5 m each way at z) so the face stays visible.
+- A person seen through a transparent windscreen card goes ghostly: glass opacity <= .07.
+- Shot sun azimuth is relative to the AVERAGE view of the shot: a shot with two cameras facing different ways needs its own sunAz (check the hero's lit side).
+- LED/brow "sad" = inner ends HIGH; inner ends low reads as angry.
+- `pushK` on a tracking camera eats the side characters: 0.0006-0.0008 when people run at the frame edges.
+- The runner-up logged the day before (1 source then) was the best story the next day: check SCRIPT.md of the previous run first.

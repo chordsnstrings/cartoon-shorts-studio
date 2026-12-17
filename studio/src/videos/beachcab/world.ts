@@ -7,7 +7,7 @@ import { LIGHTS, LOOK, LightPreset } from "./lights";
 import { TONE, CHAR, untone } from "./shade";
 import { NOINK } from "./ink";
 import { Pool, Actor, Fx, stage } from "./cast";
-import { FPS, SHOTS, camAt, ShotDef, carPose, bikePose, faceAt, fenceK, Pose } from "./story";
+import { FPS, W, SHOTS, camAt, ShotDef, carPose, bikePose, faceAt, fenceK, Pose } from "./story";
 const ROAD = 30;
 
 const glowTex = () => ctex("glowDisc", 256, 256, (g) => {
@@ -76,8 +76,8 @@ export class World {
     this.fence = makeFence(); R.add(this.fence.g);
   }
 
-  private shotSun(id: number, s: ShotDef, L: LightPreset) {
-    let v = this.sunCache.get(id);
+  private shotSun(id: number, s: ShotDef, L: LightPreset, k = 0) {
+    let v = this.sunCache.get(id + k);
     if (v) return v;
     let fx = 0, fz = 0;
     for (let f = s.a; f < s.b; f += 3) {
@@ -88,7 +88,7 @@ export class World {
     const az = THREE.MathUtils.degToRad(s.sunAz ?? L.az), el = THREE.MathUtils.degToRad(s.sunEl ?? L.el);
     const hx = fx * Math.cos(az) - fz * Math.sin(az), hz = fz * Math.cos(az) + fx * Math.sin(az);
     v = new THREE.Vector3(hx * Math.cos(el), Math.sin(el), hz * Math.cos(el)).normalize();
-    this.sunCache.set(id, v);
+    this.sunCache.set(id + k, v);
     return v;
   }
   private actor(i: number) { while (this.actors.length <= i) this.actors.push(new Actor(this.root)); return this.actors[i]; }
@@ -101,7 +101,8 @@ export class World {
     cam.fov = c.fov; cam.near = 0.05; cam.far = 2000; cam.updateProjectionMatrix(); cam.updateMatrixWorld();
     const focus = new THREE.Vector3(...c.look), dist = cam.position.distanceTo(focus);
     cam.layers.enable(NOINK);
-    const K = LOOK[s.light], sunDir = this.shotSun(id, s, L);
+    const corner = id === 2 && t >= W.turns; // shot 2 cuts from a -z view to a -x view: the corner gets its own sun
+    const K = LOOK[s.light], sunDir = this.shotSun(id, corner ? { ...s, sunAz: 115 } : s, L, corner ? 100 : 0);
     this.hemi.color.set(L.sky); this.hemi.groundColor.set(L.ground); this.hemi.intensity = L.hemiI;
     this.sun.color.set(L.sunCol); this.sun.intensity = L.sunI;
     const big = 16;

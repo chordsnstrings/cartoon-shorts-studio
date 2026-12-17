@@ -35,46 +35,50 @@ const nod = (t: number, ts: number, k = 0.05) => { const d = t - ts; return d < 
 export const HSTOP = 1.3, HPLONK = 4.02, STOP2 = W.stops2 - 0.05, PLONK = W.hood - 0.06, BUMP = W.fences;
 const XSTOP = BX - 2.55;
 export const carPose = (id: number, t: number): Pose => {
-  if (id === 1) return P(XSTOP - togo(t, HSTOP, 7, 0.75), -0.1, 0, t < HSTOP ? 6 : 0, 0, nod(t, HSTOP) + plonkDip(t, HPLONK));
+  if (id === 1) return P(XSTOP - togo(t, HSTOP, 7, 0.75) + creep(t), -0.5, 0, t < HSTOP ? 6 : 0, 0, nod(t, HSTOP) + plonkDip(t, HPLONK) + creepDip(t));
   if (id === 2) {
-    if (t < W.turns) return P(RX, 5 + 4.2 * (W.turns - t), Math.PI / 2, 4.2);
+    if (t < W.turns) return P(RX, 5 + 3.2 * (W.turns - t), Math.PI / 2, 3.2);
     const s = 2.7 * (t - W.turns), th = Math.min(Math.PI / 2, s / 5.3), ex = Math.max(0, s - 5.3 * Math.PI / 2);
     return P(RX + 5.3 - 5.3 * Math.cos(th) + ex, 5 - 5.3 * Math.sin(th), Math.PI / 2 - th, 2.7, 0, 0, th > 0.05 && th < 1.5 ? 0.04 : 0);
   }
   if (id === 3) return P(-6 + 6.7 * (t - 10.42), -0.2 + 0.35 * Math.sin(t * 2.2), -0.08 * Math.cos(t * 2.2), 6.7, 0.02 * Math.abs(Math.sin(t * 14)));
   if (id === 4) return P(HX + 7 * (t - 13.55), -0.3, 0, 7);
   if (id === 5) return P(40 + 6.7 * (t - 14.3), -0.95, 0, 6.7, 0.02 * Math.abs(Math.sin(t * 14)));
-  if (id === 6) return P(XSTOP + 0.25 - togo(t, STOP2, 4.2, 1.0), -0.35, 0, t < STOP2 ? 4 : 0, 0, nod(t, STOP2, 0.07));
-  if (id === 7) return P(XSTOP, -0.1, 0, 0, 0, plonkDip(t, PLONK));
+  if (id === 6) return P(XSTOP - 0.1 - togo(t, STOP2, 4.2, 1.0), -0.75, 0, t < STOP2 ? 4 : 0, 0, nod(t, STOP2, 0.07));
+  if (id === 7) return P(XSTOP, -0.5, 0, 0, 0, plonkDip(t, PLONK));
   if (id === 9) { const u = (t - 23.9) / 2.65, x = -5 + 7.6 * u, b = Math.abs(Math.sin(t * 7.5)); return P(x, -20 + 4.6 * u, -0.54, 3.6, 0.1 * b, 0.07 * Math.sin(t * 7.5 + 0.8), 0.05 * Math.sin(t * 5)); }
   if (id === 10) { const r = t - BUMP; return P(RX, 5.15 + togo(t, BUMP, 3.2, 0.12) + (r > 0 ? 0.35 * smooth(r / 0.35) : 0), Math.PI / 2, t < BUMP ? 3.2 : 0, 0, r > 0 ? 0.05 * Math.exp(-r * 4) * Math.cos(r * 15) : 0); }
   if (id === 11) { const b = t - W.robotaxi; return P(BX - 2.0, -1.4, -0.12, 0, b > 0 && b < 0.9 ? 0.09 * Math.abs(Math.sin(b * 10)) : 0); }
   return HIDE;
 };
+/** hook: the taxi tries its luck twice (inches forward, gets waved back) */
+export const TRY = [2.0, 2.85];
+function creep(t: number) { return TRY.reduce((a, t0) => { const d = t - t0; return a + (d < 0 || d > 0.8 ? 0 : 0.24 * (d < 0.3 ? smooth(d / 0.3) : 1 - smooth((d - 0.42) / 0.36))); }, 0); }
+function creepDip(t: number) { return TRY.reduce((a, t0) => { const d = t - t0 - 0.3; return a + (d < 0 || d > 0.6 ? 0 : -0.045 * Math.exp(-d * 5) * Math.cos(d * 18)); }, 0); }
 function plonkDip(t: number, t0: number) { const d = t - t0; return d < 0 ? 0 : -0.06 * Math.exp(-d * 5) * Math.cos(d * 18); }
 /** the bicycle (local +x forward, origin on the ground between the wheels) */
 export type BikePose = { x: number; y: number; z: number; yaw: number; lean: number; speed: number; vis: boolean };
 const onHood = (id: number, t: number, t0: number, g: BikePose): BikePose => {
   const u = smooth((t - (t0 - 0.5)) / 0.5), c = carPt(id, t, 1.22, 0.86, 0);
   const d = t - t0, bb = d > 0 ? 0.05 * Math.exp(-d * 7) * Math.abs(Math.sin(d * 18)) : 0;
-  return { x: g.x + (c[0] - g.x) * u, y: c[1] * u + 0.75 * Math.sin(Math.PI * u) * (1 - 0.45 * u) + bb, z: g.z + (c[2] - g.z) * u, yaw: Math.PI / 2, lean: 0.16 * u, speed: 0, vis: true };
+  return { x: g.x + (c[0] - g.x) * u, y: c[1] * u + 0.75 * Math.sin(Math.PI * u) * (1 - 0.45 * u) + bb, z: g.z + (c[2] - g.z) * u, yaw: g.yaw, lean: (g.yaw < 0 ? -0.16 : 0.16) * u, speed: 0, vis: true };
 };
-export const riderX = (t: number) => carPose(5, t).x - 4.2 + 7.4 * smooth((t - 14.35) / 1.75);
+export const riderX = (t: number) => carPose(5, t).x - 4.2 + 6.6 * smooth((t - 14.35) / 1.75);
 export const bikePose = (id: number, t: number): BikePose => {
   const g = (x: number, z: number, yaw: number, speed = 0): BikePose => ({ x, y: 0, z, yaw, lean: 0, speed, vis: true });
-  if (id === 1) return onHood(1, t, HPLONK, g(BX, 0.1, Math.PI / 2));
+  if (id === 1) return onHood(1, t, HPLONK, g(BX, 0.6, -Math.PI / 2));
   if (id === 2) return t < W.turns ? g(-30 + 4 * (t - 5), -1.6, 0, 4) : { ...g(0, 0, 0), vis: false };
   if (id === 5) return g(riderX(t), 0.95, 0, 8);
-  if (id === 6) return g(BX + 0.1, 0.0, Math.PI / 2);
-  if (id === 7) return onHood(7, t, PLONK, g(BX - 0.1, 0.1, Math.PI / 2));
-  if (id === 11) { const b = t - W.bicycle; return { ...g(BX + 0.1, 1.2, -0.95), y: b > 0 && b < 0.9 ? 0.09 * Math.abs(Math.sin(b * 10)) : 0 }; }
+  if (id === 6) return g(BX + 0.1, 0.75, Math.PI / 2);
+  if (id === 7) return onHood(7, t, PLONK, g(BX - 0.1, 0.5, Math.PI / 2));
+  if (id === 11) { const b = t - W.bicycle; return { ...g(BX - 0.1, 1.15, -1.0), y: b > 0 && b < 0.9 ? 0.09 * Math.abs(Math.sin(b * 10)) : 0 }; }
   return { ...g(0, 0, 0), vis: false };
 };
 /** the taxi's LED face */
 export type Face = "happy" | "neutral" | "shock" | "sad" | "up" | "wink" | "love" | "blink";
 export const faceAt = (id: number, t: number): Face => {
   const bl = Math.floor(t * 30) % 67 < 4;
-  if (id === 1) return t < 0.85 ? "happy" : t < HPLONK - 0.25 ? (t < 1.9 ? "shock" : bl ? "blink" : "neutral") : t < HPLONK + 0.5 ? "shock" : "sad";
+  if (id === 1) return t < 0.85 ? "happy" : t < HPLONK - 0.25 ? (t < 1.9 ? "shock" : TRY.some((t0) => t >= t0 && t < t0 + 0.32) ? "happy" : TRY.some((t0) => t >= t0 + 0.32 && t < t0 + 0.62) ? "shock" : "neutral") : t < HPLONK + 0.5 ? "shock" : "sad";
   if (id === 6) return t < STOP2 - 0.9 ? "happy" : "shock";
   if (id === 7) return t < PLONK - 0.25 ? (bl ? "blink" : "neutral") : t < PLONK + 0.45 ? "up" : "sad";
   if (id === 9) return bl ? "blink" : "sad";
@@ -91,7 +95,7 @@ export type Place = "beach";
 export type ShotDef = { id: number; a: number; b: number; light: Light; place: Place; sunAz?: number; sunEl?: number };
 const F = (s: number) => Math.round(s * FPS);
 const CUTS = [0, 5.22, 10.42, 12.5, 14.3, 16.24, 19.6, 22.75, 23.9, 26.55, 30.0];
-const AZ = [125, 115, 135, 120, 158, 125, 158, 120, 125, 130, 160];
+const AZ = [158, -136, 135, 120, 158, 125, 158, 120, 125, 130, 160];
 export const SHOTS: ShotDef[] = CUTS.map((c, i) => ({ id: i + 1, a: F(c), b: i + 1 < CUTS.length ? F(CUTS[i + 1]) : TOTAL, light: "day", place: "beach", sunAz: AZ[i], sunEl: 46 }));
 export const XFADE: Record<number, number> = {};
 export const FLASH_AT = F(5.22);
@@ -145,12 +149,12 @@ export const placeAt = (pos: V3, look: V3, fov: number, depth: number, nx: numbe
 /** opening camera per shot (cast.ts places people along these views) */
 export const VIEW: Record<number, { pos: V3; tgt: V3; fov: number }> = {
   1: { pos: [BX + 5.4, 2.35, 1.0], tgt: [BX - 1.4, 1.2, -0.05], fov: 52 },
-  6: { pos: [BX + 3.9, 1.75, 1.2], tgt: [BX - 1.4, 1.2, 0.2], fov: 50 },
+  6: { pos: [BX + 4.2, 1.9, 0.75], tgt: [BX - 1.4, 1.15, -0.05], fov: 50 },
   7: { pos: [BX + 4.3, 2.1, -1.5], tgt: [BX - 1.0, 1.1, 0.45], fov: 52 },
   8: { pos: [HX + 0.7, 1.75, 0.7], tgt: [HX + 0.35, 1.4, HZ], fov: 52 },
   9: { pos: [8.2, 2.2, -9.6], tgt: [0.6, 0.9, -16.6], fov: 50 },
   10: { pos: [-11.4, 2.3, -2.6], tgt: [-15.6, 1.2, 4.6], fov: 54 },
-  11: { pos: [BX + 6.7, 2.1, 0.0], tgt: [BX - 0.6, 1.15, -0.1], fov: 54 },
+  11: { pos: [BX + 7.2, 2.15, 0.0], tgt: [BX - 0.6, 1.15, -0.1], fov: 54 },
 };
 const VW = (id: number, k: number, rest: Partial<Cam> = {}, d = 5, dp: V3 = [0, 0, 0], dt: V3 = [0, 0, 0]): Shot => {
   const v = VIEW[id]; return AD([v.pos[0] + dp[0], v.pos[1] + dp[1], v.pos[2] + dp[2]], [v.tgt[0] + dt[0], v.tgt[1] + dt[1], v.tgt[2] + dt[2]], k, { fov: v.fov, ...rest }, d);
@@ -164,11 +168,11 @@ const CAMS: Record<number, Key[]> = {
     // over the access road toward the sea, the taxi rolls down to the path ... then eye level at the corner sign
     { f: F(5.22), s: (f) => AD([RX + 0.8, 8.2, 26], [RX + 0.6, 0.6, 2], pushK(f, F(5.22), 0.002), { fov: 50, roll: -0.02 }, 10) },
     { f: F(6.3), dur: 40, s: (f) => AD([RX + 1.0, 6.6, 22], [RX + 0.8, 0.5, 1], pushK(f, F(6.3), 0.002), { fov: 48, roll: 0.02 }, 10) },
-    { f: F(W.turns), cut: true, s: (f) => AD([-5.4, 1.5, -0.6], [-14.6, 1.3, 3.5 - 2.5 * smooth((tf(f) - 8.5) / 1.7)], pushK(f, F(W.turns), 0.0012, 0.004, 25), { fov: 56, roll: 0.03 }) },
+    { f: F(W.turns), cut: true, s: (f) => AD([-5.4, 1.5, -0.6], [-14.6, 1.3, 3.5 - 3.1 * smooth((tf(f) - 8.5) / 1.7)], pushK(f, F(W.turns), 0.0012, 0.004, 25), { fov: 56, roll: 0.03 }) },
   ],
-  3: [{ f: F(10.42), s: (f) => { const c = carPose(3, tf(f)); return AD([c.x + 8.3, 1.75, 0.35], [c.x + 1.5, 1.2, 0.0], pushK(f, F(10.42), 0.0016, 0.004, 25), { fov: 50, roll: -0.035 }); } }],
+  3: [{ f: F(10.42), s: (f) => { const c = carPose(3, tf(f)); return AD([c.x + 8.3, 1.75, 0.35], [c.x + 1.5, 1.2, 0.0], pushK(f, F(10.42), 0.0006, 0.002, 25), { fov: 50, roll: -0.035 }); } }],
   4: [{ f: F(12.5), s: (f) => AD([HX + 0.9, 1.9, 2.9], [HX + 0.3, 1.4, HZ], pushK(f, F(12.5), 0.0025, 0.007, 25), { fov: 48, roll: 0.03 }) }],
-  5: [{ f: F(14.3), s: (f) => { const c = carPose(5, tf(f)); return AD([c.x + 8.2, 1.75, 0.5], [c.x + 1.5, 1.2, 0.05], pushK(f, F(14.3), 0.0018, 0.005, 25), { fov: 50, roll: 0.04 }); } }],
+  5: [{ f: F(14.3), s: (f) => { const c = carPose(5, tf(f)); return AD([c.x + 8.8, 1.8, 0.1], [c.x + 1.5, 1.2, 0.05], pushK(f, F(14.3), 0.0008, 0.003, 25), { fov: 50, roll: 0.04 }); } }],
   6: [
     { f: F(16.24), s: (f) => VW(6, pushK(f, F(16.24), 0.0015), { roll: -0.03 }) },
     { f: F(17.5), dur: 34, s: (f) => VW(6, pushK(f, F(17.5), 0.0012), { roll: 0.02 }, 5, [-0.55, -0.1, -0.1]) },
@@ -188,7 +192,7 @@ const CAMS: Record<number, Key[]> = {
 
 /** impact kicks: [t (film seconds), gain] */
 const KICKS: [number, number][] = [
-  [HSTOP, 0.9], [HPLONK, 0.9], [W.turns + 0.1, 0.4], [W.fifteen, 0.4], [W.trees, 0.5], [W.races, 0.4], [STOP2, 0.9], [PLONK, 0.9], [W.hurt, 0.3], [W.sand, 0.4],
+  [HSTOP, 0.9], [2.3, 0.5], [3.15, 0.6], [HPLONK, 0.9], [W.turns + 0.1, 0.4], [W.fifteen, 0.4], [W.trees, 0.5], [W.races, 0.4], [STOP2, 0.9], [PLONK, 0.9], [W.hurt, 0.3], [W.sand, 0.4],
   [W.digital, 0.4], [BUMP, 0.8], [W.robotaxi, 0.4], [W.bicycle, 0.4], [W.everywhere, 0.4],
 ];
 export const kickAt = (t: number) => {

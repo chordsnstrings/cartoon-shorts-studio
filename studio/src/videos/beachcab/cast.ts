@@ -2,7 +2,7 @@
 // bridge / trolley shorts) plus effect cards. Cards live on the NOINK layer so the world ink never outlines their quads.
 import * as THREE from "three";
 import { Pen, bodyFront, bodySide, fxShadow, fxContact, fxPuff, Outfit, Expr, FrontOpts, SideOpts, INK } from "./toon";
-import { FPS, SHOTS, W, smooth, clamp01, at, carPt, carPose, riderX, placeAt, VIEW, SEAT, HX, HZ, BX, RX, PZ, HSTOP, HPLONK, STOP2, PLONK, BUMP, V3 } from "./story";
+import { FPS, SHOTS, W, smooth, clamp01, at, carPt, carPose, riderX, placeAt, VIEW, SEAT, HX, HZ, BX, RX, PZ, HSTOP, HPLONK, TRY, STOP2, PLONK, BUMP, V3 } from "./story";
 import { UMB } from "./build";
 import { LIGHTS } from "./lights";
 import { NOINK } from "./ink";
@@ -246,6 +246,11 @@ const fxCrab = (p: Pen, k: number) => {
     p.stroke([[120 + s * 52, 86], [120 + s * 88, 60]], 11, "#c8402c"); p.ell(120 + s * 94, 42 - 6 * k, 22, 18, "#f06a4a", 6); p.stroke([[120 + s * 22, 76], [120 + s * 24, 46]], 6); p.ell(120 + s * 24, 40, 12, 12, "#ffffff", 5); p.dot(120 + s * 22, 41, 5); }
   p.ell(120, 100, 62, 40, "#f06a4a", 7); p.arc(120, 102, 20, 12, 20, 160, 6);
 };
+/** two palms pressed together, fingers up */
+const fxPray = (p: Pen) => { for (const s of [-1, 1]) { p.poly([[60, 12], [60 + s * 14, 16], [60 + s * 24, 60], [60 + s * 30, 104], [60 + s * 22, 128], [60, 130]], "#f5c9a0", 6); p.band([[60 + s * 4, 136], [60 + s * 34, 134]], "#1f7f78", 20, 3); } p.stroke([[60, 14], [60, 126]], 5); };
+/** an open "stop" hand */
+const fxPalm = (p: Pen) => { const skin = "#f5c9a0"; for (const [x, y] of [[34, 26], [52, 14], [71, 14], [89, 26]]) { p.stroke([[x, y], [x * 0.75 + 15, 74]], 21); } p.stroke([[12, 66], [38, 88]], 21); p.ell(61, 84, 34, 34, skin, 6); for (const [x, y] of [[34, 26], [52, 14], [71, 14], [89, 26]]) p.stroke([[x, y], [x * 0.75 + 15, 78]], 13, skin); p.stroke([[12, 66], [40, 88]], 13, skin); };
+const fxPhone = (p: Pen) => { p.poly([[14, 10], [50, 4], [62, 112], [26, 118]], "#2b2d36", 6); p.poly([[20, 22], [47, 18], [55, 98], [29, 102]], "#7fd6ea", 0); };
 const fxBell = (p: Pen) => { p.ell(60, 66, 46, 46, "#f2c43a", 8, 180, 360); p.poly([[8, 66], [112, 66], [112, 80], [8, 80]], "#e0a63a", 7); p.ell(60, 18, 9, 9, "#fff6e4", 6); };
 const fxArcs = (p: Pen, u: number, col: string) => { for (let k = 0; k < 3; k++) { const r = 40 + 55 * k + 20 * u, pts: P2[] = []; for (let i = 0; i <= 12; i++) { const a = -0.8 + 1.6 * i / 12; pts.push([30 + r * Math.cos(a), 128 + r * Math.sin(a)]); } p.stroke(pts, 20 - 3 * k, INK); p.stroke(pts, 11 - 2 * k, col); } };
 const fxQ = (p: Pen) => { const c: P2[] = []; for (let i = 0; i <= 16; i++) { const a = (200 + i * 15.5) * Math.PI / 180; c.push([100 + 46 * Math.cos(a), 78 + 46 * Math.sin(a)]); } c.push([100, 140], [100, 160]); p.stroke(c, 44); p.stroke(c, 24, "#ffd84a"); p.ell(100, 208, 18, 18, "#ffd84a", 10); };
@@ -285,12 +290,13 @@ const shots = (cam: CamInfo, out: Stage, id: number, t: number) => {
     void b;
     standing(cam, out, 1, CYC, m[0], m[2], t, done ? { expr: "grin", look: 0.5, headTilt: 5, reach: [[215, 610], [385, 610]] }
       : lift ? { expr: "stern", look: 0.8, headTilt: 6, reach: [[400, 430], [505, 470]] }
-      : st ? { expr: t < 2.1 ? "shock" : "stern", look: 0.8, headTilt: t < 2.1 ? -4 : 4, reach: [null, [505, 530]] }
+      : st ? (() => { const w = TRY.some((t0) => t >= t0 + 0.12 && t < t0 + 0.72); return { expr: t < 2.1 ? "shock" : "stern", look: 0.8, headTilt: t < 2.1 ? -4 : w ? 8 : 3, reach: [null, w ? [500, 350 + 10 * Math.sin(t * 30)] : [505, 530]] } as FrontOpts; })()
       : { expr: "shock", look: 0.4, headTilt: -8, reach: [[110, 400 + 14 * Math.sin(t * 30)], [490, 400 - 14 * Math.sin(t * 30)]] });
+    if (TRY.some((t0) => t >= t0 + 0.12 && t < t0 + 0.72)) { const h = onCard(cam, m[0], 0, m[2], 504, 318 + 10 * Math.sin(t * 30), 0.1); fx1(out, "palm", 120, 130, fxPalm, h[0], h[1], h[2], 0.26, 0.28, 0.08); }
     if (st && t < 3.2) sweat(out, cam, t, m[0], 0, m[2]);
     // people leaping out of the way behind it
     const u = smooth(t / 0.9), run = t < 1.5;
-    for (const [i, o, x, z0, z1] of [[2, JOG, BX - 4.6, 0.9, 2.35], [3, TOUR, BX - 5.6, -1.2, -2.45], [4, MUM, BX - 8.2, 0.6, 2.2]] as const) {
+    for (const [i, o, x, z0, z1] of [[2, JOG, BX - 4.6, 1.75, 2.35], [3, TOUR, BX - 5.6, -2.0, -2.5], [4, MUM, BX - 8.2, 1.7, 2.3]] as const) {
       const z = z0 + (z1 - z0) * u;
       if (run) running(cam, out, i, o, x, z, t, { expr: "shock", reach: [[130, 330], [470, 330]] });
       else standing(cam, out, i, o, x, z, t, { expr: done ? "relief_open" : "nervous", look: i === 3 ? -0.5 : 0.5, reach: done ? undefined : [[240, 560], [360, 560]] });
@@ -312,20 +318,20 @@ const shots = (cam: CamInfo, out: Stage, id: number, t: number) => {
   if (id === 3) {
     // rolling along the path, happily; people run ahead of it
     const c = carPose(3, t);
-    running(cam, out, 2, JOG, c.x + 3.2, 0.98 + 0.08 * Math.sin(t * 3), t, { expr: "shock", reach: [[130, 340], [470, 340]] });
-    running(cam, out, 3, TOUR, c.x + 2.6, -1.12, t, { expr: "nervous", reach: [[150, 480], [450, 480]] });
-    sweat(out, cam, t, c.x + 2.6, 0, -1.12, 1);
+    running(cam, out, 2, JOG, c.x + 3.2, 0.9 + 0.06 * Math.sin(t * 3), t, { expr: "shock", reach: [[130, 340], [470, 340]] });
+    running(cam, out, 3, TOUR, c.x + 2.4, -1.05, t, { expr: "nervous", reach: [[150, 480], [450, 480]] });
+    sweat(out, cam, t, c.x + 2.4, 0, -1.05, 1);
     streaks(out, cam, t, c.x, 1, 10);
     for (let k = 0; k < 2; k++) { const u = (t * 2.4 + k * 0.5) % 1; fx1(out, `tp${Math.floor(u * 10)}`, 300, 300, (p) => fxPuff(p, u), c.x - 1.9 - 1.6 * u, 0.35, c.z + (k ? 0.7 : -0.7), 0.9, 0.7, 0, true); }
   }
   if (id === 4 || id === 8) {
     // three people behind one thin palm
     const ok = id === 8 && at(t, W.hurt - 0.35), pop = id === 4 ? smooth((t - 12.5) / 0.25) : 1, near = id === 4 && t > 13.2 && t < 14.0;
-    const sp = ok ? 1.0 + 0.1 * smooth((t - W.hurt + 0.35) / 0.3) : pop, duck = near ? -0.06 : 0;
+    const sp = ok ? 1.0 + 0.4 * smooth((t - W.hurt + 0.35) / 0.3) : pop, duck = near ? -0.06 : 0;
     const E = (a: FrontOpts["expr"], b: FrontOpts["expr"]) => (ok ? b : a);
-    standing(cam, out, 2, JOG, HX - 0.5 * sp, HZ - 0.35, t, { expr: E(near ? "shock" : "nervous", "relief_open"), look: near ? -0.6 : 0.5, headTilt: -5, reach: ok ? undefined : [[260, 540], [400, 520]] }, duck, 0.07);
-    standing(cam, out, 4, MUM, HX + 0.45 * sp, HZ - 0.5, t, { expr: E(near ? "shock" : "nervous", "relief"), look: near ? -0.6 : -0.5, headTilt: 6, reach: ok ? undefined : [[200, 520], [340, 540]] }, duck, -0.07);
-    standing(cam, out, 3, TOUR, HX + 1.22 * sp, HZ - 0.75, t, { expr: E(near ? "shock" : "nervous", "grin"), look: near ? -0.6 : -0.4, headTilt: 8, reach: ok ? undefined : [[190, 520], [330, 540]] }, duck, -0.1);
+    standing(cam, out, 2, JOG, HX - 0.36 * sp, HZ - 0.35, t, { expr: E(near ? "shock" : "nervous", "relief_open"), look: near ? -0.6 : 0.5, headTilt: -5, reach: ok ? undefined : [[260, 540], [400, 520]] }, duck, 0.07);
+    standing(cam, out, 4, MUM, HX + 0.34 * sp, HZ - 0.5, t, { expr: E(near ? "shock" : "nervous", "relief"), look: near ? -0.6 : -0.5, headTilt: 6, reach: ok ? undefined : [[200, 520], [340, 540]] }, duck, -0.07);
+    standing(cam, out, 3, TOUR, HX + 0.86 * sp, HZ - 0.75, t, { expr: E(near ? "shock" : "nervous", "grin"), look: near ? -0.6 : -0.4, headTilt: 8, reach: ok ? undefined : [[190, 520], [330, 540]] }, duck, -0.1);
     if (!ok) sweat(out, cam, t, HX + 0.48, 0, HZ - 0.3, 2);
     if (ok) sparkles(out, cam, t, W.hurt - 0.2, [HX, 1.9, HZ + 0.2], 9, 1.0);
   }
@@ -339,32 +345,32 @@ const shots = (cam: CamInfo, out: Stage, id: number, t: number) => {
   }
   if (id === 6) {
     // eyes shut, hands together, the taxi rolling up behind him ... it stops
-    const m = PL(3.15, -0.3), pr = at(t, W.front + 0.25), st = at(t, STOP2), open = at(t, STOP2 + 0.28);
+    const m = PL(3.4, -0.42), pr = at(t, W.front + 0.25), st = at(t, STOP2), open = at(t, STOP2 + 0.28);
     standing(cam, out, 1, CYC, m[0], m[2], t, open ? { expr: "relief_open", headTilt: 5, reach: [[225, 600], [375, 600]] }
-      : pr ? { expr: "pained", blink: 1, headTilt: -3 + 1.5 * Math.sin(t * 22), reach: [[288, 520], [314, 520]] }
+      : pr ? { expr: "nervous", blink: 1, headTilt: -3 + 1.2 * Math.sin(t * 22), reach: [[282, 520], [318, 520]] }
       : { expr: "nervous", look: 0.7, reach: [[200, 560], [400, 560]] });
-    if (pr && !open) { sweat(out, cam, t, m[0], 0, m[2], 0); }
+    if (pr && !open) { const h = onCard(cam, m[0], 0, m[2], 300, 488, 0.09); fx1(out, "pray", 120, 160, fxPray, h[0], h[1], h[2], 0.2, 0.27); sweat(out, cam, t, m[0], 0, m[2], 0); }
     puffs(out, "pf", t, STOP2 - 0.12, [carPt(6, t, 1.3, 0.1, 0.9), carPt(6, t, 1.3, 0.1, -0.9)], 1.0);
     if (st) sparkles(out, cam, t, STOP2 + 0.28, onCard(cam, m[0], 0, m[2], 300, 330, -0.1), 8, 0.62);
   }
   if (id === 7) {
     // bike onto the hood; hands dusted off; then the phone
     const m = PL(3.9, -0.52), lift = t > PLONK - 0.55 && t < PLONK + 0.12, done = at(t, PLONK + 0.12), call = at(t, W.calls - 0.1);
-    standing(cam, out, 1, CYC, m[0], m[2], t, call ? { expr: at(t, W.police) ? "talk" : "neutral", look: 0.3, headTilt: 5, prop: "phone" }
+    standing(cam, out, 1, CYC, m[0], m[2], t, call ? { expr: at(t, W.police) ? "talk" : "neutral", look: 0.3, headTilt: 4, reach: [null, [438, 372]] }
       : done ? { expr: "smile_closed", look: 0, headTilt: 4, reach: [[275 + 16 * Math.sin(t * 24), 590], [325 - 16 * Math.sin(t * 24), 590]] }
       : lift ? { expr: "stern", look: -0.8, headTilt: 6, reach: [[400, 430], [505, 470]] } : { expr: "stern", look: 0.8, reach: [null, [505, 540]] });
     powAt(out, "pl", t, PLONK, carPt(7, t, 1.5, 1.05, 0.72), 0.75);
-    if (call) { const e = onCard(cam, m[0], 0, m[2], 470, 455, 0.05), u = (t * 2) % 1; fx1(out, `ph${Math.floor(u * 8)}`, 256, 256, (p) => fxArcs(p, u, "#7ff6ff"), e[0], e[1], e[2], 0.42, 0.42, 0.5); }
+    if (call) { const e = onCard(cam, m[0], 0, m[2], 428, 338, 0.09); fx1(out, "phone", 76, 124, fxPhone, e[0], e[1], e[2], 0.17, 0.28, 0.12); }
   }
   if (id === 9) {
     // a human at the (wheel-less) front, bouncing off across the sand past a sunbather
     const s = carPt(9, t, ...SEAT);
-    out.places.push({ ...person(cam, who(5, EMP), s[0], s[1] + 0.2 + 0.02 * Math.sin(t * 15), s[2], { side: false, mirror: false }, { mode: "sit", expr: at(t, W.across) ? "nervous" : "smile", look: 0.2, blink: lidAt(t, 5), reach: [[245, 720], [355, 720]] }, {}, 0.85) });
+    out.places.push({ ...person(cam, who(5, EMP), s[0], s[1] + 0.17 + 0.02 * Math.sin(t * 15), s[2], { side: false, mirror: false }, { mode: "sit", expr: at(t, W.across) ? "nervous" : "smile", look: 0.2, blink: lidAt(t, 5), reach: [[245, 720], [355, 720]] }, {}, 0.93) });
     const m: V3 = [4.45, 0, -12.2];
-    out.places.push(person(cam, who(6, SUNB), m[0], 0.06, m[2], { side: false, mirror: false }, { mode: "sit", expr: at(t, W.across) ? "shock" : "neutral", look: -0.7, headTilt: -6, blink: lidAt(t, 6) }, {}));
-    blob(out, m[0], 0, m[2], 1.4, 0.9);
+    out.places.push(person(cam, who(6, SUNB), m[0], 0.0, m[2], { side: false, mirror: false }, { mode: "sit", expr: at(t, W.across) ? "stern" : "neutral", look: 0.7, headTilt: -6, blink: lidAt(t, 6) }, {}));
+    blob(out, m[0] - 0.05, 0, m[2] - 0.06, 1.1, 0.9);
     for (let k = 0; k < 6; k++) { const u = (t * 2 + k / 6) % 1, p = carPt(9, t, -1.5 - 1.5 * u, 0.25 + 0.35 * u, k % 2 ? 0.75 : -0.75); fx1(out, `sd${Math.floor(u * 10)}`, 300, 300, (g) => fxSand(g, u), p[0], p[1], p[2], 0.85, 0.85); }
-    const cq = 0.25 * (t - 23.9), k = Math.floor(t * 9) % 2; fx1(out, `crab${k}`, 240, 160, (p) => fxCrab(p, k), 4.85 + 0.68 * cq, 0.2, -12.95 - 0.73 * cq, 0.5, 0.34);
+    const cq = 0.1 * (t - 23.9), k = Math.floor(t * 9) % 2; fx1(out, `crab${k}`, 240, 160, (p) => fxCrab(p, k), 4.7 + 0.68 * cq, 0.2, -12.95 - 0.73 * cq, 0.5, 0.34);
   }
   if (id === 10) {
     // a police officer raises the digital fence; the taxi boops into it
@@ -375,16 +381,16 @@ const shots = (cam: CamInfo, out: Stage, id: number, t: number) => {
   }
   if (id === 11) {
     // taxi or bicycle? both do their best
-    const m = PL(5.0, -0.1), r = at(t, W.robotaxi), bi = at(t, W.bicycle), se = at(t, W.send), ev = at(t, W.bikes2);
+    const m = PL(5.4, -0.1), r = at(t, W.robotaxi), bi = at(t, W.bicycle), se = at(t, W.send), ev = at(t, W.bikes2);
     standing(cam, out, 1, CYC, m[0], m[2], t, ev ? { expr: "laugh", headTilt: 5 * Math.sin(t * 9), wave: Math.sin(t * 13) }
       : se ? { expr: "grin", look: 0, headTilt: 4, reach: [null, [380, 560]] }
       : bi ? { expr: "grin", look: -0.8, headTilt: -6, reach: [[110, 520], null] }
       : r ? { expr: "neutral", look: 0.8, headTilt: 6, reach: [null, [490, 520]] }
       : { expr: "neutral", look: 0, reach: [[150, 560], [450, 560]] });
     if (r && !se) { const q2 = onCard(cam, m[0], 0, m[2], 300, 35, 0.02), s = 0.36 + 0.03 * Math.sin(t * 9); fx1(out, "qm", 200, 240, fxQ, q2[0], q2[1], q2[2], s, s * 1.2); }
-    if (bi) { const d = t - W.bicycle, on = d < 0.9; if (on) { const c: V3 = [BX + 0.35, 1.7, 1.35]; fx1(out, "bell", 120, 90, fxBell, c[0], c[1] + 0.25, c[2], 0.36, 0.27, 0.25 * Math.sin(d * 30)); sparkles(out, cam, t, W.bicycle, [BX + 0.1, 1.2, 1.3], 8, 0.8); } }
+    if (bi) { const d = t - W.bicycle, on = d < 0.9; if (on) { const c: V3 = [BX + 0.15, 1.7, 1.2]; fx1(out, "bell", 120, 90, fxBell, c[0], c[1] + 0.25, c[2], 0.36, 0.27, 0.25 * Math.sin(d * 30)); sparkles(out, cam, t, W.bicycle, [BX + 0.1, 1.2, 1.3], 8, 0.8); } }
     if (r && !bi) sparkles(out, cam, t, W.robotaxi, carPt(11, t, 1.2, 1.3, 0), 9, 1.1, "#ffb0c8");
-    walking(cam, out, 2, JOG, BX - 7 + 0.9 * (t - 30), 1.9, t, 1); walking(cam, out, 4, MUM, BX - 11 + 0.9 * (t - 30), 0.9, t, 1);
+    walking(cam, out, 4, MUM, BX - 11 + 0.9 * (t - 30), 0.75, t, 1);
   }
 };
 

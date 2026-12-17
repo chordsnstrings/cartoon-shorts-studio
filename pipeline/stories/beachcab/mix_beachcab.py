@@ -401,6 +401,7 @@ def sfx():
     ev(S, brake_squeak(r, 0.55), HSTOP - 0.5, 1.0, 0, "BRAKE SQUEAL")
     ev(S, clunk(r, 110), HSTOP, 0.6, 0, "stop lurch")
     for i in range(9): ev(S, X.stroll_step(r, 0.5), 0.05 + i * 0.1, 0.5, 0.4 - 0.1 * i, "running feet" if i == 0 else "")
+    for k, t0 in enumerate((2.0, 2.85)): ev(S, bloop(r, 500 + 80 * k, 900), t0, 0.5, 0.2, "taxi tries its luck"); ev(S, ev_whine(0.35, r, 240, 340, 0.3), t0, 0.8, 0.1); ev(S, clunk(r, 130), t0 + 0.3, 0.4, 0.1, "dip")
     ev(S, X.whoosh(0.45, r, 0.6, 300, 3000, tail=0.1), HPLONK - 0.45, 0.5, -0.1, "bike lift")
     ev(S, clunk(r, 240), HPLONK - 0.01, 1.1, 0, "BIKE ON HOOD"); ev(S, X.rattle(0.4, r, 40), HPLONK, 0.5, 0, "bike rattle"); ev(S, bike_bell(r, 1), HPLONK + 0.02, 0.5, 0.1, "bell ding")
     ev(S, sad_trombone(r)[:ns(0.7)], HPLONK + 0.35, 0.0)

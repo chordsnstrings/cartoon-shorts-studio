@@ -1,0 +1,60 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.5
+
+-   0.000  f   0  EV whine in
+-   0.000  f   0  surf bed
+-   0.000  f   0  tyres on pavers
+-   0.050  f   2  running feet
+-   0.800  f  24  BRAKE SQUEAL
+-   1.300  f  39  stop lurch
+-   2.000  f  60  taxi tries its luck
+-   2.300  f  69  dip
+-   2.850  f  86  taxi tries its luck
+-   3.150  f  94  dip
+-   3.570  f 107  bike lift
+-   4.010  f 120  BIKE ON HOOD
+-   4.020  f 121  bike rattle
+-   4.040  f 121  bell ding
+-   5.020  f 151  to flash
+-   5.250  f 158  EV whine
+-   5.250  f 158  gulls / birds
+-   5.900  f 177  bike bell far
+-   8.000  f 240  blinker
+-   8.000  f 240  tyres on pavers
+-   9.150  f 274  kerb bump
+-  10.420  f 313  EV whine
+-  10.450  f 314  running feet
+-  12.520  f 376  leaves
+-  12.600  f 378  hide boing
+-  13.100  f 393  TAXI WHOOSH PAST
+-  14.320  f 430  bike chain
+-  15.200  f 456  overtake whoosh
+-  16.280  f 488  bike skid
+-  16.500  f 495  taxi approaching
+-  16.950  f 508  heartbeat
+-  18.200  f 546  BRAKE SQUEAL
+-  18.720  f 562  stop lurch
+-  19.000  f 570  relief sparkle
+-  20.460  f 614  bike lift
+-  20.900  f 627  BIKE ON HOOD
+-  20.930  f 628  bell ding
+-  21.130  f 634  hand dusting
+-  21.620  f 649  phone dial
+-  23.180  f 695  relief sparkle
+-  23.900  f 717  sand spray
+-  23.900  f 717  whine over sand
+-  23.950  f 718  crab clicks
+-  24.050  f 722  suspension boing
+-  26.600  f 798  EV whine
+-  27.420  f 823  FENCE RISES
+-  27.600  f 828  fence hum
+-  27.970  f 839  BOOP into fence
+-  27.970  f 839  zap
+-  28.470  f 854  taxi sad
+-  30.450  f 914  taxi bloop
+-  31.750  f 952  BIKE BELL
+-  32.000  f 960  taxi sad
+-  32.500  f 975  boing
+-  33.650  f1010  wave sparkle
+-  34.750  f1042  button bell

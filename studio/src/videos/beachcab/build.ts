@@ -314,7 +314,7 @@ export const makeTaxi = () => {
   const face = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.375), fm); face.position.set(1.84, 0.61, 0); face.rotation.y = Math.PI / 2; g.add(face);
   for (const z of [-0.75, 0.75]) { const hl = new THREE.Mesh(new THREE.SphereGeometry(0.1, 14, 10), glow("taxiHead", "#fff6d0", 1.7)); hl.position.set(1.72, 0.62, z * 0.99); g.add(hl); const tl = new THREE.Mesh(new THREE.BoxGeometry(0.06, 0.12, 0.26), glow("taxiTail", "#ff3a2a", 1.5)); tl.position.set(-1.8, 0.64, z * 0.85); g.add(tl); }
   // light see-through windscreen + rear glass (no ink, so the empty seats read)
-  const gl = new THREE.MeshBasicMaterial({ color: "#bfe8ff", transparent: true, opacity: 0.22, depthWrite: false, side: THREE.DoubleSide });
+  const gl = new THREE.MeshBasicMaterial({ color: "#bfe8ff", transparent: true, opacity: 0.07, depthWrite: false, side: THREE.DoubleSide });
   for (const q4 of [quad(V(0.98, 0.86, 0.7), V(0.98, 0.86, -0.7), V(0.34, 1.62, -0.7), V(0.34, 1.62, 0.7)), quad(V(-1.42, 0.9, -0.7), V(-1.42, 0.9, 0.7), V(-1.14, 1.62, 0.7), V(-1.14, 1.62, -0.7))]) { const m = new THREE.Mesh(q4, gl); m.layers.set(NOINK); m.renderOrder = 2; g.add(m); }
   const wheels = wheelSet(g, [[-1.12, 0.78], [-1.12, -0.78], [1.12, 0.78], [1.12, -0.78]], 0.34, 0.24, "#fff6e4");
   return { g, wheels, fm, faces: Object.fromEntries(FACES.map((f) => [f, faceTex(f)])) as Record<Face, THREE.CanvasTexture> };
@@ -340,7 +340,7 @@ export const makeBike = () => {
 };
 /** the digital fence: glowing posts + see-through grid panels along the path edge and across the road mouth; scale.y = height */
 const fenceTex = () => ctex("fenceGrid", 256, 256, (g) => {
-  g.clearRect(0, 0, 256, 256); g.fillStyle = "rgba(90,235,255,0.13)"; g.fillRect(0, 0, 256, 256);
+  g.clearRect(0, 0, 256, 256); g.fillStyle = "rgba(90,235,255,0.06)"; g.fillRect(0, 0, 256, 256);
   g.strokeStyle = "rgba(170,250,255,0.95)"; g.lineWidth = 9; for (const v of [4, 128, 252]) { g.beginPath(); g.moveTo(0, v); g.lineTo(256, v); g.stroke(); g.beginPath(); g.moveTo(v, 0); g.lineTo(v, 256); g.stroke(); }
 });
 export const makeFence = () => {
