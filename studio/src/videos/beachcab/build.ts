@@ -292,7 +292,7 @@ const pod = (pts: [number, number][], halfW: number, bev = 0.1) => {
 };
 export const makeTaxi = () => {
   const g = new THREE.Group();
-  const body = lam("taxiBody", () => ({ color: "#f2bd3c" })), dark = lam("taxiDark", () => ({ color: "#2b2d36" })), cream = lam("taxiCream", () => ({ color: "#fff6e4" })), seat = lam("taxiSeat", () => ({ color: "#4a8f9a" }));
+  const body = lam("taxiBody", () => ({ color: "#f2bd3c", side: THREE.DoubleSide })), dark = lam("taxiDark", () => ({ color: "#2b2d36" })), cream = lam("taxiCream", () => ({ color: "#fff6e4" })), seat = lam("taxiSeat", () => ({ color: "#4a8f9a" }));
   const bx = (x0: number, y0: number, z0: number, x1: number, y1: number, z1: number) => boxGeo(V(x0, y0, z0), V(x1, y1, z1), 0, true);
   const bar = (x0: number, y0: number, x1: number, y1: number, z: number, w = 0.1) => { const d = Math.hypot(x1 - x0, y1 - y0); return new THREE.BoxGeometry(w, d, 0.09).applyMatrix4(At((x0 + x1) / 2, (y0 + y1) / 2, z, 0, 0, Math.atan2(y1 - y0, x1 - x0) - Math.PI / 2)); };
   const curveP: [number, number][] = [[-1.6, 0.34], [1.62, 0.34], [1.76, 0.46], [1.76, 0.7], [1.6, 0.8], [0.9, 0.86], [-1.35, 0.9], [-1.66, 0.82], [-1.76, 0.6], [-1.74, 0.44]];

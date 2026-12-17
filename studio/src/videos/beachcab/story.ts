@@ -42,7 +42,7 @@ export const carPose = (id: number, t: number): Pose => {
     return P(RX + 5.3 - 5.3 * Math.cos(th) + ex, 5 - 5.3 * Math.sin(th), Math.PI / 2 - th, 2.7, 0, 0, th > 0.05 && th < 1.5 ? 0.04 : 0);
   }
   if (id === 3) return P(-6 + 6.7 * (t - 10.42), -0.2 + 0.35 * Math.sin(t * 2.2), -0.08 * Math.cos(t * 2.2), 6.7, 0.02 * Math.abs(Math.sin(t * 14)));
-  if (id === 4) return P(HX + 7 * (t - 13.55), -0.3, 0, 7);
+  if (id === 4) return P(HX + 7 * (t - 13.55), -1.35, 0, 7);
   if (id === 5) return P(40 + 6.7 * (t - 14.3), -0.95, 0, 6.7, 0.02 * Math.abs(Math.sin(t * 14)));
   if (id === 6) return P(XSTOP - 0.1 - togo(t, STOP2, 4.2, 1.0), -0.75, 0, t < STOP2 ? 4 : 0, 0, nod(t, STOP2, 0.07));
   if (id === 7) return P(XSTOP, -0.5, 0, 0, 0, plonkDip(t, PLONK));
@@ -171,7 +171,7 @@ const CAMS: Record<number, Key[]> = {
     { f: F(W.turns), cut: true, s: (f) => AD([-5.4, 1.5, -0.6], [-14.6, 1.3, 3.5 - 3.1 * smooth((tf(f) - 8.5) / 1.7)], pushK(f, F(W.turns), 0.0012, 0.004, 25), { fov: 56, roll: 0.03 }) },
   ],
   3: [{ f: F(10.42), s: (f) => { const c = carPose(3, tf(f)); return AD([c.x + 8.3, 1.75, 0.35], [c.x + 1.5, 1.2, 0.0], pushK(f, F(10.42), 0.0006, 0.002, 25), { fov: 50, roll: -0.035 }); } }],
-  4: [{ f: F(12.5), s: (f) => AD([HX + 0.9, 1.9, 2.9], [HX + 0.3, 1.4, HZ], pushK(f, F(12.5), 0.0025, 0.007, 25), { fov: 48, roll: 0.03 }) }],
+  4: [{ f: F(12.5), s: (f) => AD([HX + 0.9, 2.75, 3.9], [HX + 0.3, 1.2, HZ], pushK(f, F(12.5), 0.0012), { fov: 48, roll: 0.03 }) }],
   5: [{ f: F(14.3), s: (f) => { const c = carPose(5, tf(f)); return AD([c.x + 8.8, 1.8, 0.1], [c.x + 1.5, 1.2, 0.05], pushK(f, F(14.3), 0.0008, 0.003, 25), { fov: 50, roll: 0.04 }); } }],
   6: [
     { f: F(16.24), s: (f) => VW(6, pushK(f, F(16.24), 0.0015), { roll: -0.03 }) },
