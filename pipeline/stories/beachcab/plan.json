@@ -1,0 +1,12 @@
+{"length_s": 35.4, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "sunny Miami beach surf-latin groove", "surf guitar, bongos, marimba, muted trumpet, upright bass, light drums", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 5.25, "style": "bright frantic surf-chase groove with immediate energy, brass stab and cheeky stop near the end, original melody"},
+  {"name": "beach", "s": 5.25, "e": 10.43, "style": "breezy sunny beach mambo, marimba and bongos, strolling"},
+  {"name": "panic", "s": 10.43, "e": 14.3, "style": "silly panic chase, fast bongos, scurrying pizzicato and trumpet trills"},
+  {"name": "race", "s": 14.3, "e": 19.6, "style": "heroic surf guitar race building up, then a hushed suspense tremolo, ending in a relieved ta-da"},
+  {"name": "park", "s": 19.6, "e": 22.75, "style": "deadpan tiptoe bass with a dry muted trumpet joke"},
+  {"name": "sand", "s": 22.75, "e": 26.55, "style": "lazy wobbling tropical shuffle, goofy slide guitar"},
+  {"name": "fence", "s": 26.55, "e": 29.95, "style": "sneaky electronic pulse with marimba, playful tech feel"},
+  {"name": "ending", "s": 29.95, "e": 35.4, "style": "bouncy happy surf-latin outro, cheeky button ending"}
+ ]}
