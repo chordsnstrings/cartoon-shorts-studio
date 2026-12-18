@@ -1,0 +1,42 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -16.3
+
+-   0.000  f   0  BOILING OVER
+-   0.000  f   0  bed
+-   0.000  f   0  pot rattle
+-   1.070  f  32  panel beep
+-   1.100  f  33  HEAT DOWN slide
+-   1.250  f  38  settling
+-   2.090  f  63  foam sinks
+-   3.000  f  90  ta-da sparkle
+-   3.600  f 108  wink
+-   4.367  f 131  bed
+-   4.380  f 131  cut whoosh
+-   8.210  f 246  CES confetti
+-   8.230  f 247  confetti pop
+-   9.730  f 292  sensor badge
+-  10.467  f 314  bed
+-  10.980  f 329  eyes close
+-  12.290  f 369  feel waves
+-  13.000  f 390  BUBBLES build
+-  13.000  f 390  bed
+-  15.260  f 458  POT TREMBLES
+-  17.220  f 517  SENSE ping
+-  19.267  f 578  bed
+-  19.450  f 584  HEAT DOWN
+-  21.960  f 659  clean sparkle
+-  22.600  f 678  bed
+-  22.730  f 682  paper pops
+-  23.150  f 694  paper rustle
+-  23.510  f 705  lens slide
+-  24.580  f 737  check ding
+-  25.700  f 771  SOUP boils over
+-  25.700  f 771  bed
+-  26.660  f 800  uh-oh slide
+-  27.270  f 818  sweat drip
+-  27.867  f 836  bed
+-  28.040  f 841  ? pop
+-  30.210  f 906  send whoosh
+-  30.410  f 912  send ding
+-  31.860  f 956  laugh boing

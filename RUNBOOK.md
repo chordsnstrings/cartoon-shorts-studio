@@ -490,3 +490,13 @@ Repo-specific helpers for those steps:
 - LED/brow "sad" = inner ends HIGH; inner ends low reads as angry.
 - `pushK` on a tracking camera eats the side characters: 0.0006-0.0008 when people run at the frame edges.
 - The runner-up logged the day before (1 source then) was the best story the next day: check SCRIPT.md of the previous run first.
+
+## Gotchas (from the boil short)
+- Reuse: `studio/src/videos/boil` = KITCHEN (buildKitchen) + a hob whose backguard is a live LED FACE PANEL with heat bars (world.ts drawPanel) + `makePot`/
+  `posePot` (bubbles, foam, drips, tremble). Any "smart appliance" story can give the appliance a face on a panel instead of adding a robot card.
+- A pot close-up from rim height shows only the outside: look down ~35 deg (lens ~0.6 m above the rim) so foam/bubbles inside read.
+- Verifier reads: foam balls poking through a pot wall = sores/polka dots (hide outer balls until the foam is high); yellow lumpy foam = brain/cauliflower
+  (smooth orange cap + drips); flat dash eyes = bored (draw blinks as closed arcs).
+- A close push-in toward the hob flies the lens past the cook's card: skip her card while the camera is close (cam.pos.z test in cast.ts).
+- SFX under a short spoken line ("Soup is...") masked it in whisper: keep loud beds 0.4 gain or start them after the word.
+- Kitchen interior at 2K: ~8 min per 170-frame chunk (6 chunks, jobs=1).

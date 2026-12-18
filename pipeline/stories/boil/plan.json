@@ -1,0 +1,12 @@
+{"length_s": 34.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "cosy kitchen sitcom with a bubbly cooking-show bounce", "pizzicato strings, marimba, clarinet, bassoon, glockenspiel, light brushed drums, upright bass", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.4, "style": "frantic bubbling pizzicato and rising clarinet trill, then a sudden comic calm with a glockenspiel sparkle, original melody"},
+  {"name": "reveal", "s": 4.4, "e": 10.4, "style": "proud shiny product-reveal bounce, marimba and glockenspiel over brushed drums, cheerful"},
+  {"name": "feel", "s": 10.4, "e": 13.0, "style": "soft curious tiptoe, muted marimba and a dreamy harp gliss"},
+  {"name": "tremble", "s": 13.0, "e": 19.3, "style": "building suspense, tremolo strings and bubbling bassoon getting faster and higher, rattling shaker"},
+  {"name": "calm", "s": 19.3, "e": 22.6, "style": "relieved warm resolution, gentle major chord, happy clarinet melody"},
+  {"name": "fineprint", "s": 22.6, "e": 25.6, "style": "sneaky detective pizzicato walking bass, deadpan pause"},
+  {"name": "soup", "s": 25.6, "e": 28.6, "style": "silly sad trombone-like bassoon wobble over bubbly marimba"},
+  {"name": "ending", "s": 28.6, "e": 34.0, "style": "bouncy happy outro, full playful band, cheeky button ending"}
+ ]}
