@@ -500,3 +500,12 @@ Repo-specific helpers for those steps:
 - A close push-in toward the hob flies the lens past the cook's card: skip her card while the camera is close (cam.pos.z test in cast.ts).
 - SFX under a short spoken line ("Soup is...") masked it in whisper: keep loud beds 0.4 gain or start them after the word.
 - Kitchen interior at 2K: ~8 min per 170-frame chunk (6 chunks, jobs=1).
+
+## Gotchas (from the tether short)
+- Reuse: `studio/src/videos/tether/zip3d.ts` = a winged delivery drone (lift rotors on booms, pusher, V-tail, LED eyes) + a POD on a TETHER (pod top in
+  world space, faces the camera via podSpin, inked cylinder tether); story.ts `zipAt`/`lowerY` (drop from 62 m with a soft landing). Hexacopter + yard from delivery.
+- A pow star where a pod touches down reads as an explosion; use a soft puff (cast.ts `poof`). A pump bottle reads as hand soap: `fxShampoo` (flip cap).
+- pushK on the hook creeps 1 m toward a near character in 4 s (head fills the frame): 0.0008 when someone stands ~3 m from the lens.
+- "Way up high" shots: start on the person at ground level, tilt up, tilt back down with the pod; add drifting cloud cards (fxCloud, soft) or the sky is empty.
+- Static street wires cross sky shots of flying props: hide cables per shot (world.ts mesh.visible) when they cut through the hero.
+- The research agent with the full criteria found the story in ~3 min. Yard + sky short at 2K: ~5.5 min per 170-frame chunk (6 chunks, jobs=1).

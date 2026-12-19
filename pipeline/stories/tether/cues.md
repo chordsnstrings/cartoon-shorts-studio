@@ -1,0 +1,45 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -15.9
+
+-   0.000  f   0  TETHER DRONE hum
+-   0.000  f   0  WINCH down
+-   0.000  f   0  bed day
+-   4.010  f 120  pod touch
+-   4.140  f 124  ta-da
+-   4.650  f 140  hex rotor
+-   4.650  f 140  wing rotor
+-   4.667  f 140  bed day
+-   6.170  f 185  contract pop
+-   6.570  f 197  STAMP
+-   7.200  f 216  HEX fly-by
+-   7.200  f 216  bed day
+-   7.630  f 229  pages flip
+-  10.533  f 316  bed day
+-  10.550  f 316  hex hover
+-  11.800  f 354  SWOOP in
+-  12.230  f 367  ! pop
+-  12.280  f 368  jolt boing
+-  13.980  f 419  zipline sparkle
+-  14.700  f 441  CRUISE pass
+-  14.700  f 441  bed day
+-  16.670  f 500  box pop
+-  17.000  f 510  bed day
+-  17.000  f 510  far hum
+-  18.210  f 546  up whistle
+-  19.440  f 583  WINCH DROP
+-  19.490  f 585  drop whoosh
+-  21.060  f 632  pod land
+-  21.600  f 648  WOBBLY ROTOR
+-  21.600  f 648  bed day
+-  23.850  f 716  ZAP power line
+-  23.870  f 716  fall whoosh
+-  24.250  f 728  CRASH roof
+-  24.750  f 742  dizzy tweet
+-  25.667  f 770  bed day
+-  26.670  f 800  bottle squeak
+-  27.650  f 830  hum
+-  27.667  f 830  bed day
+-  28.000  f 840  winch up
+-  28.870  f 866  q pop
+-  30.090  f 903  send ding

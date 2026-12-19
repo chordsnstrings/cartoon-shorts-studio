@@ -1,0 +1,10 @@
+{"length_s": 34.0, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "breezy suburban sky adventure with a light whimsical bounce", "pizzicato strings, marimba, flute, clarinet, glockenspiel, ukulele, light brushed drums, upright bass", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 4.6, "style": "buzzing propeller-like flute trill, then a slow descending glockenspiel line like something lowered on a string, comic surprise, original melody"},
+  {"name": "hired", "s": 4.6, "e": 7.2, "style": "cheeky big band-style sting, plucky and proud, then a beat of silence"},
+  {"name": "history", "s": 7.2, "e": 14.7, "style": "curious ticking marimba montage, gentle bounce over brushed drums, mildly sneaky"},
+  {"name": "float", "s": 14.7, "e": 21.6, "style": "airy floating flute and harp over soft ukulele, high in the sky, calm and wondrous, light pizzicato descending like a tether"},
+  {"name": "crash", "s": 21.6, "e": 27.6, "style": "deadpan comic bassoon wobble, a silly falling slide then a sad little tuba plop, sneaky pizzicato"},
+  {"name": "ending", "s": 27.6, "e": 34.0, "style": "bouncy happy outro, full playful band, cheeky button ending"}
+ ]}
