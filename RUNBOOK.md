@@ -509,3 +509,13 @@ Repo-specific helpers for those steps:
 - "Way up high" shots: start on the person at ground level, tilt up, tilt back down with the pod; add drifting cloud cards (fxCloud, soft) or the sky is empty.
 - Static street wires cross sky shots of flying props: hide cables per shot (world.ts mesh.visible) when they cut through the hero.
 - The research agent with the full criteria found the story in ~3 min. Yard + sky short at 2K: ~5.5 min per 170-frame chunk (6 chunks, jobs=1).
+
+## Gotchas (from the rally short)
+- Reuse: `studio/src/videos/rally` = indoor SPORTS HALL (buildHall: court along z with net at z 0, tiered stands, LED wall, light rigs) + scripted
+  ball/shuttle flights (story.ts `Flight`/`shuttleAt`, cast.ts `shuttle()` orients the card along screen velocity + soft trail) + rackets in hands
+  (rfx.ts `drawRacket`, toon `racket` opt, neo `racket`). Works for any human-vs-machine sport story (tennis, ping-pong, football robots).
+- Props held overhead leave the 600x1000 card canvas (racket head clipped at the top/right): keep held props inside the canvas - overhead =
+  hand at y ~260-300 with the prop leaning ~30-40 deg over the head; neo hand overhead: ra 130 / re 20.
+- Side stands near a high wide camera put crowd-card arms into the frame corners: skip side cards closer than ~6.5 m or in front of the lens.
+- Verifier reads: arcs beside a robot head = headphones (radar = a soft scan cone from the visor); hands up near the head with a prop over it =
+  despair (one fist up); a thin dense string grid moires into a rainbow at stills scale (7x8 thick strings).

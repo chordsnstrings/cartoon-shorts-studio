@@ -1,0 +1,54 @@
+# Cues
+
+LUFS mix -15.0, TP -1.2 dBTP, voice -15.9
+
+-   0.000  f   0  crowd bed
+-   0.000  f   0  smash whoosh 1
+-   0.100  f   3  shoe squeak
+-   0.360  f  11  LAND 1
+-   0.550  f  16  crowd whoa
+-   1.160  f  35  HIT smash 2
+-   1.620  f  49  land smash 2
+-   3.850  f 116  robot cheer chime
+-   3.950  f 118  crowd aww
+-   4.200  f 126  flash whoosh
+-   4.500  f 135  crowd cheer
+-   6.930  f 208  fans for him
+-   6.980  f 209  shoe squeak
+-   8.560  f 257  robot wave servo
+-   8.810  f 264  radar bleep
+-   9.930  f 298  RADAR pings
+-  11.260  f 338  arms-out servo
+-  11.760  f 353  tape measure zip
+-  12.990  f 390  MEDAL ding
+-  12.990  f 390  crowd cheer
+-  14.093  f 423  rally hits
+-  17.160  f 515  BULB ding
+-  17.690  f 531  shot whoosh
+-  17.990  f 540  SLOW servo
+-  18.580  f 557  LAND behind it
+-  19.420  f 583  ? pop
+-  20.830  f 625  HIT SMASH
+-  21.080  f 632  late servo
+-  21.130  f 634  land SMASH
+-  21.180  f 635  crowd cheer
+-  21.870  f 656  HIT DROP
+-  22.220  f 667  robot skid
+-  22.490  f 675  land DROP
+-  22.520  f 676  crowd cheer
+-  22.860  f 686  fake step
+-  23.310  f 699  HIT FAKE
+-  23.860  f 716  land FAKE
+-  23.910  f 717  crowd cheer
+-  23.910  f 717  crowd whoa
+-  24.210  f 726  crowd cheer
+-  24.410  f 732  robot sag
+-  25.440  f 763  crowd cheer
+-  27.300  f 819  WIN cheer
+-  27.300  f 819  confetti pops
+-  28.680  f 860  dial pop
+-  29.920  f 898  DIAL clicks
+-  30.220  f 907  POWERDOWN
+-  31.300  f 939  beckon servos
+-  31.920  f 958  crowd cheer
+-  31.920  f 958  send ding
