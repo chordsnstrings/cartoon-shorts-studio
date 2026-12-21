@@ -43,6 +43,7 @@ import { HoloShort, HOLO_FRAMES } from "./videos/holo/Short";
 import { BoilShort, BOIL_FRAMES } from "./videos/boil/Short";
 import { TetherShort, TETHER_FRAMES } from "./videos/tether/Short";
 import { RallyShort, RALLY_FRAMES } from "./videos/rally/Short";
+import { WeddingShort, WEDDING_FRAMES } from "./videos/wedding/Short";
 export const RemotionRoot: React.FC = () => (
   <>
     <Composition id="HotpotShort" component={HotpotShort} durationInFrames={HOTPOT_FRAMES} fps={30} width={1080} height={1920} />
@@ -87,6 +88,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="BoilShort" component={BoilShort} durationInFrames={BOIL_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="TetherShort" component={TetherShort} durationInFrames={TETHER_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="RallyShort" component={RallyShort} durationInFrames={RALLY_FRAMES} fps={30} width={1080} height={1920} />
+    <Composition id="WeddingShort" component={WeddingShort} durationInFrames={WEDDING_FRAMES} fps={30} width={1080} height={1920} />
     <Composition id="BeachcabShort" component={BeachcabShort} durationInFrames={BEACHCAB_FRAMES} fps={30} width={1080} height={1920} />
   </>
 );

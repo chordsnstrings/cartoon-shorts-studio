@@ -1,0 +1,10 @@
+{"length_s": 32.5, "model_id": "music_v1",
+ "global": ["instrumental", "playful cartoon comedy score", "a silly wedding march played by robots", "pipe organ, pizzicato strings, glockenspiel, harp glissandos, bouncy tuba, light drums, cute synth robot blips", "no vocals"],
+ "sections": [
+  {"name": "hook", "s": 0, "e": 5.3, "style": "comic grand wedding-march fanfare on organ and brass with robotic synth blips, a big cymbal swell and harp glissando on 'wedding'"},
+  {"name": "messages", "s": 5.3, "e": 9.6, "style": "busy chattering pizzicato and typing-like marimba ostinato, many tiny synth message pings, bustling"},
+  {"name": "poems", "s": 9.6, "e": 15.9, "style": "sweet romantic serenade, solo violin and harp, then a tender music-box lullaby"},
+  {"name": "failing", "s": 15.9, "e": 21.9, "style": "mischievous sneaky bassoon and pizzicato, playful tick-tock, a comic wrong-note buzzer motif"},
+  {"name": "deadpan", "s": 21.9, "e": 26.2, "style": "awkward deadpan: a single plucked note and soft organ chord, then the music grinds to a halt like a record slowing down"},
+  {"name": "ending", "s": 26.2, "e": 32.5, "style": "warm bouncy playful wedding-march outro on glockenspiel and tuba, cheeky button ending"}
+ ]}

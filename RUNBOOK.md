@@ -519,3 +519,15 @@ Repo-specific helpers for those steps:
 - Side stands near a high wide camera put crowd-card arms into the frame corners: skip side cards closer than ~6.5 m or in front of the lens.
 - Verifier reads: arcs beside a robot head = headphones (radar = a soft scan cone from the visor); hands up near the head with a prop over it =
   despair (one fist up); a thin dense string grid moires into a rainbow at stills scale (7x8 thick strings).
+
+## Gotchas (from the wedding short)
+- Reuse: `studio/src/videos/wedding` = the arcade SERVER ROOM dressed as a WEDDING (flower arch, aisle runner, bunting, cake table, cradle on rockers,
+  test desk + live monitor `monTex` + a 3D chip that slides), robot outfits in agent.ts (`veil` + flower crown, `tux` + bow tie, `bouquet`, `scroll`,
+  `envelope`, `bonnet` for a baby robot at scale ~.55) and wfx.ts (chat bubbles, heart, chip icon, red-X badge, poem page, envelope, pause badge,
+  RSVP card). Works for any "AI agents did something human" story.
+- A "the model was paused" beat: freeze the cast with story.ts `animT` (cast time held at the word) while the camera keeps creeping, plus a
+  desaturation overlay; QA sees no frozen span and the freeze still reads.
+- Screen-texture icons + fx badges over them double up (verifier: "misaligned double X"): draw neutral dots in the texture and let the fx pop on top.
+- A drawn veil must be drawn BEFORE the legs/torso (behind the body), or it veils the torso.
+- Quick 0.5-scale full previews take ~1 h on 2 CPUs (the 1080 buffer is still rendered): skip them, check stills, go straight to final.sh.
+- The research agent found the story in ~7 min. Server room at 2K: ~12 min per 163-frame chunk (6 chunks, jobs=1).
